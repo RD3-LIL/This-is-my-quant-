@@ -1,0 +1,227 @@
+{
+  "date": "2026-11-28",
+  "sample_mode": true,
+  "factor_method": "last-backtest",
+  "factor_picks": [
+    {
+      "ticker": "MRK",
+      "score": null,
+      "q": null,
+      "g": null,
+      "v": null,
+      "m": null,
+      "r": null
+    },
+    {
+      "ticker": "PG",
+      "score": null,
+      "q": null,
+      "g": null,
+      "v": null,
+      "m": null,
+      "r": null
+    },
+    {
+      "ticker": "GOOGL",
+      "score": null,
+      "q": null,
+      "g": null,
+      "v": null,
+      "m": null,
+      "r": null
+    },
+    {
+      "ticker": "PEP",
+      "score": null,
+      "q": null,
+      "g": null,
+      "v": null,
+      "m": null,
+      "r": null
+    },
+    {
+      "ticker": "JNJ",
+      "score": null,
+      "q": null,
+      "g": null,
+      "v": null,
+      "m": null,
+      "r": null
+    },
+    {
+      "ticker": "MSFT",
+      "score": null,
+      "q": null,
+      "g": null,
+      "v": null,
+      "m": null,
+      "r": null
+    },
+    {
+      "ticker": "V",
+      "score": null,
+      "q": null,
+      "g": null,
+      "v": null,
+      "m": null,
+      "r": null
+    },
+    {
+      "ticker": "HD",
+      "score": null,
+      "q": null,
+      "g": null,
+      "v": null,
+      "m": null,
+      "r": null
+    },
+    {
+      "ticker": "BAC",
+      "score": null,
+      "q": null,
+      "g": null,
+      "v": null,
+      "m": null,
+      "r": null
+    },
+    {
+      "ticker": "JPM",
+      "score": null,
+      "q": null,
+      "g": null,
+      "v": null,
+      "m": null,
+      "r": null
+    },
+    {
+      "ticker": "KO",
+      "score": null,
+      "q": null,
+      "g": null,
+      "v": null,
+      "m": null,
+      "r": null
+    },
+    {
+      "ticker": "NFLX",
+      "score": null,
+      "q": null,
+      "g": null,
+      "v": null,
+      "m": null,
+      "r": null
+    },
+    {
+      "ticker": "CSCO",
+      "score": null,
+      "q": null,
+      "g": null,
+      "v": null,
+      "m": null,
+      "r": null
+    },
+    {
+      "ticker": "MA",
+      "score": null,
+      "q": null,
+      "g": null,
+      "v": null,
+      "m": null,
+      "r": null
+    },
+    {
+      "ticker": "META",
+      "score": null,
+      "q": null,
+      "g": null,
+      "v": null,
+      "m": null,
+      "r": null
+    },
+    {
+      "ticker": "NVDA",
+      "score": null,
+      "q": null,
+      "g": null,
+      "v": null,
+      "m": null,
+      "r": null
+    },
+    {
+      "ticker": "ORCL",
+      "score": null,
+      "q": null,
+      "g": null,
+      "v": null,
+      "m": null,
+      "r": null
+    },
+    {
+      "ticker": "UNH",
+      "score": null,
+      "q": null,
+      "g": null,
+      "v": null,
+      "m": null,
+      "r": null
+    },
+    {
+      "ticker": "XOM",
+      "score": null,
+      "q": null,
+      "g": null,
+      "v": null,
+      "m": null,
+      "r": null
+    },
+    {
+      "ticker": "AMZN",
+      "score": null,
+      "q": null,
+      "g": null,
+      "v": null,
+      "m": null,
+      "r": null
+    }
+  ],
+  "pairs": [],
+  "earnings_due_7d": [],
+  "target_weights": {
+    "equal_weight": {
+      "MRK": 0.05,
+      "PG": 0.05,
+      "GOOGL": 0.05,
+      "PEP": 0.05,
+      "JNJ": 0.05,
+      "MSFT": 0.05,
+      "V": 0.05,
+      "HD": 0.05,
+      "BAC": 0.05,
+      "JPM": 0.05,
+      "KO": 0.05,
+      "NFLX": 0.05,
+      "CSCO": 0.05,
+      "MA": 0.05,
+      "META": 0.05,
+      "NVDA": 0.05,
+      "ORCL": 0.05,
+      "UNH": 0.05,
+      "XOM": 0.05,
+      "AMZN": 0.05
+    },
+    "inverse_vol": {}
+  },
+  "risk": {
+    "forecast_vol_pct": null,
+    "target_vol_pct": 15.0,
+    "vol_target_exposure": 1.0,
+    "drawdown_brake": 1.0,
+    "current_drawdown_pct": null,
+    "applied_exposure": 1.0,
+    "cash_pct": 0,
+    "oos_var_5pct_monthly_pct": -5.7,
+    "oos_cvar_5pct_monthly_pct": -8.5,
+    "oos_max_drawdown_pct": -21.7,
+    "oos_sharpe": 1.16
+  }
+}

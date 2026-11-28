@@ -1,0 +1,50 @@
+{
+  "1": {
+    "n_months": 115,
+    "mean_spread_top_minus_bottom": -0.001,
+    "spread_annualised": -0.0123,
+    "spread_t_stat_nw": -0.47,
+    "spread_p_value": 0.6418,
+    "mean_excess_top_minus_spy": 0.004,
+    "excess_t_stat_nw": 1.95,
+    "excess_p_value": 0.0537,
+    "hit_rate_top_beats_bottom": 0.478,
+    "hit_rate_top_beats_spy": 0.583
+  },
+  "3": {
+    "n_months": 114,
+    "mean_spread_top_minus_bottom": -0.0034,
+    "spread_annualised": -0.0137,
+    "spread_t_stat_nw": -0.6,
+    "spread_p_value": 0.5488,
+    "mean_excess_top_minus_spy": 0.0105,
+    "excess_t_stat_nw": 1.9,
+    "excess_p_value": 0.0606,
+    "hit_rate_top_beats_bottom": 0.447,
+    "hit_rate_top_beats_spy": 0.658
+  },
+  "6": {
+    "n_months": 111,
+    "mean_spread_top_minus_bottom": -0.0092,
+    "spread_annualised": -0.0184,
+    "spread_t_stat_nw": -0.9,
+    "spread_p_value": 0.37,
+    "mean_excess_top_minus_spy": 0.0205,
+    "excess_t_stat_nw": 1.94,
+    "excess_p_value": 0.0551,
+    "hit_rate_top_beats_bottom": 0.432,
+    "hit_rate_top_beats_spy": 0.649
+  },
+  "12": {
+    "n_months": 105,
+    "mean_spread_top_minus_bottom": -0.0215,
+    "spread_annualised": -0.0215,
+    "spread_t_stat_nw": -1.13,
+    "spread_p_value": 0.2625,
+    "mean_excess_top_minus_spy": 0.0436,
+    "excess_t_stat_nw": 2.3,
+    "excess_p_value": 0.0233,
+    "hit_rate_top_beats_bottom": 0.457,
+    "hit_rate_top_beats_spy": 0.705
+  }
+}

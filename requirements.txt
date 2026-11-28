@@ -1,0 +1,10 @@
+# Quant Lab - unified requirements for the daily run.
+# Each module also keeps its own requirements.txt; this file is the
+# union, so `pip install -r requirements.txt` once covers everything.
+yfinance>=0.2.40
+pandas>=2.0
+numpy>=1.26
+scipy>=1.11
+statsmodels>=0.14
+matplotlib>=3.6
+pyyaml>=6.0

@@ -1,0 +1,6 @@
+sharpe_a,sharpe_b,diff,ci_low,ci_high,p_value,sharpe_a_ci,sharpe_b_ci,n_boot,block,method,pair
+1.02,1.17,-0.15,-0.43,0.27,0.495,"[0.2, 2.28]","[0.41, 2.37]",5000,3,paired block bootstrap,EQ-VT - EQ
+1.03,1.17,-0.13,-0.44,0.23,0.499,"[0.28, 2.2]","[0.41, 2.37]",5000,3,paired block bootstrap,INVOL-VT - EQ
+0.89,1.17,-0.28,-0.86,0.21,0.263,"[0.27, 1.83]","[0.41, 2.37]",5000,3,paired block bootstrap,MV-VT - EQ
+1.12,1.17,-0.05,-0.42,0.32,0.844,"[0.38, 2.25]","[0.41, 2.37]",5000,3,paired block bootstrap,RP-VT - EQ
+1.17,0.79,0.38,0.11,0.76,0.006,"[0.41, 2.37]","[0.07, 1.76]",5000,3,paired block bootstrap,EQ - SPY

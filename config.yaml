@@ -1,0 +1,46 @@
+# Quant Lab - one config file for the whole system.
+# Change a number here and every module in run_daily.py uses it.
+# You never have to edit code in five places to change one rule.
+# See README.md for what each setting means in plain English.
+
+# --- Universe -------------------------------------------------------
+# Factor universe: the v2 list (72 names: 32 large caps + 40 mid caps).
+# Pairs and earnings use their own smaller lists inside their folders;
+# run_daily.py adds those tickers to the price download automatically.
+factor_universe_file: "factor-backtester-v2/universe_v2.txt"
+benchmark: "SPY"
+
+# --- Factor (the one that worked) -----------------------------------
+top_n: 20                 # hold the top 20 stocks by Model Score
+rebalance: "monthly"      # factor picks only change at month-end
+cost_bps: 10              # trading cost, basis points per dollar traded
+
+# --- Pairs (flat out-of-sample: use as a watchlist, not a trade) ---
+pairs_entry_z: 2.0        # enter when the spread is 2 std devs out
+pairs_exit_z: 0.0         # exit when it comes back to its mean
+pairs_stop_z: 4.0         # give up at 4 std devs, the pair may be broken
+pairs_max_hold_days: 60
+pairs_top_n: 5            # only the top 5 pairs from the scan get a z-score
+
+# --- Earnings drift (lost money out-of-sample: watch only) --------
+earnings_hold_days: 20
+earnings_cost_bps: 20     # round-trip cost
+earnings_lookahead_days: 7  # flag earnings due in the next 7 days
+
+# --- Portfolio / risk (the optimizer's verdict: equal weight won) ---
+# Default target weights are EQUAL WEIGHT on the factor top 20.
+# Risk sizing (inverse-vol / mean-variance / risk parity) is shown
+# for comparison, because out-of-sample it did NOT beat equal weight.
+# Do not pay for complexity that does not earn.
+target_vol: 0.15          # aim for 15% annual volatility; hold cash above it
+max_weight: 0.10          # no single stock over 10% (mean-variance cap)
+sector_cap: 0.30          # no sector over 30% (mean-variance cap)
+drawdown_brake_pct: 0.15  # over 15% below peak, halve exposure
+drawdown_recover_pct: 0.05  # resume full exposure within 5% of peak
+lookback_days: 252        # volatility / covariance lookback, trading days
+
+# --- Daily run -------------------------------------------------------
+price_lookback: "2y"      # prices fetched for momentum, vol, pairs z-scores
+state_file: "results/daily_state.json"
+report_file: "results/daily_report.md"
+signals_file: "results/daily_signals.json"

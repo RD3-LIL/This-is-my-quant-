@@ -1,0 +1,207 @@
+{
+  "universe": [
+    "AAPL",
+    "MSFT",
+    "NVDA",
+    "AMZN",
+    "GOOGL",
+    "META",
+    "AVGO",
+    "AMD",
+    "JPM",
+    "BAC",
+    "XOM",
+    "CVX",
+    "UNH",
+    "JNJ",
+    "LLY",
+    "MRK",
+    "ABBV",
+    "PFE",
+    "WMT",
+    "HD",
+    "COST",
+    "PG",
+    "KO",
+    "PEP",
+    "NFLX",
+    "CRM",
+    "ORCL",
+    "ADBE",
+    "CSCO",
+    "QCOM"
+  ],
+  "benchmark": "SPY",
+  "start": "2022-01-01",
+  "end": "2026-11-28",
+  "split_date": "2025-01-01",
+  "hold_days": 20,
+  "cost_bps_round_trip": 20,
+  "horizons_trading_days": [
+    1,
+    5,
+    20,
+    60
+  ],
+  "n_events_with_surprise": 553,
+  "n_events_in_sample": 322,
+  "n_events_out_of_sample": 231,
+  "mean_surprise_pct": 5.294864376130199,
+  "median_surprise_pct": 3.64,
+  "corr_surprise_vs_next_day_reaction": 0.15079637333365584,
+  "decile_cutoffs_pct_in_sample": [
+    -1.8029999999999995,
+    0.7920000000000001,
+    1.781,
+    2.7660000000000005,
+    3.575,
+    5.015999999999999,
+    6.507,
+    8.798000000000002,
+    14.092000000000006
+  ],
+  "long_short_spread_event_level": {
+    "in_sample": {
+      "top_decile_ret_1d": {
+        "n": 33,
+        "mean": -0.009338352569409571,
+        "median": -0.010186779718882375,
+        "win_rate": 0.24242424242424243
+      },
+      "bottom_decile_ret_1d": {
+        "n": 33,
+        "mean": -0.0007262874897591105,
+        "median": -0.0030333175393860694,
+        "win_rate": 0.42424242424242425
+      },
+      "ls_spread_ret_1d": -0.00861206507965046,
+      "top_decile_ret_5d": {
+        "n": 33,
+        "mean": -0.001974286123882561,
+        "median": 0.004436449220205587,
+        "win_rate": 0.5151515151515151
+      },
+      "bottom_decile_ret_5d": {
+        "n": 33,
+        "mean": -0.003617222011134643,
+        "median": 0.0004886510873081135,
+        "win_rate": 0.5151515151515151
+      },
+      "ls_spread_ret_5d": 0.001642935887252082,
+      "top_decile_ret_20d": {
+        "n": 33,
+        "mean": 0.01562551033344268,
+        "median": 0.015045266720125074,
+        "win_rate": 0.6060606060606061
+      },
+      "bottom_decile_ret_20d": {
+        "n": 33,
+        "mean": 0.02201341567070636,
+        "median": 0.017614026922807113,
+        "win_rate": 0.6363636363636364
+      },
+      "ls_spread_ret_20d": -0.0063879053372636815,
+      "top_decile_ret_60d": {
+        "n": 33,
+        "mean": 0.0416882217979404,
+        "median": 0.0350575196742402,
+        "win_rate": 0.6363636363636364
+      },
+      "bottom_decile_ret_60d": {
+        "n": 33,
+        "mean": 0.04110945306858526,
+        "median": 0.01700881427821299,
+        "win_rate": 0.5454545454545454
+      },
+      "ls_spread_ret_60d": 0.0005787687293551391
+    },
+    "out_of_sample": {
+      "top_decile_ret_1d": {
+        "n": 34,
+        "mean": 0.00220534413354292,
+        "median": 9.269735983086398e-05,
+        "win_rate": 0.5
+      },
+      "bottom_decile_ret_1d": {
+        "n": 17,
+        "mean": -0.004038044196181034,
+        "median": -0.00833771659071869,
+        "win_rate": 0.29411764705882354
+      },
+      "ls_spread_ret_1d": 0.006243388329723954,
+      "top_decile_ret_5d": {
+        "n": 34,
+        "mean": 0.013739860796488838,
+        "median": 0.013262554183968269,
+        "win_rate": 0.6470588235294118
+      },
+      "bottom_decile_ret_5d": {
+        "n": 17,
+        "mean": 0.0016717386275097806,
+        "median": -0.006404199731318004,
+        "win_rate": 0.35294117647058826
+      },
+      "ls_spread_ret_5d": 0.012068122168979057,
+      "top_decile_ret_20d": {
+        "n": 31,
+        "mean": 0.017786845703715606,
+        "median": -0.008348022362402506,
+        "win_rate": 0.45161290322580644
+      },
+      "bottom_decile_ret_20d": {
+        "n": 16,
+        "mean": -0.001488322310542023,
+        "median": -0.013408562221368547,
+        "win_rate": 0.4375
+      },
+      "ls_spread_ret_20d": 0.01927516801425763,
+      "top_decile_ret_60d": {
+        "n": 31,
+        "mean": 0.040302158336585674,
+        "median": 0.013043966109298701,
+        "win_rate": 0.5483870967741935
+      },
+      "bottom_decile_ret_60d": {
+        "n": 12,
+        "mean": 0.08205562626960237,
+        "median": 0.07764388348292828,
+        "win_rate": 0.6666666666666666
+      },
+      "ls_spread_ret_60d": -0.0417534679330167
+    }
+  },
+  "daily_portfolio_full": {
+    "trading_days": 1253,
+    "days_with_positions": 859,
+    "ls_total_return": -0.14617005694448493,
+    "ls_sharpe": -0.07658457974221493,
+    "ls_max_drawdown": -0.32713450135247346,
+    "long_only_total_return": -0.0051321487933879695,
+    "long_only_sharpe": 0.08995833903850452,
+    "long_only_max_drawdown": -0.39581991681917456
+  },
+  "daily_portfolio_in_sample": {
+    "trading_days": 775,
+    "days_with_positions": 499,
+    "ls_total_return": -0.11424740958570856,
+    "ls_sharpe": -0.14425958083169568,
+    "ls_max_drawdown": -0.27386865672676763,
+    "long_only_total_return": 0.13600239289407434,
+    "long_only_sharpe": 0.32530449041717124,
+    "long_only_max_drawdown": -0.2837752721044821
+  },
+  "daily_portfolio_out_of_sample": {
+    "trading_days": 478,
+    "days_with_positions": 360,
+    "ls_total_return": -0.03604013999422184,
+    "ls_sharpe": 0.012078357134071618,
+    "ls_max_drawdown": -0.32713450135247363,
+    "long_only_total_return": -0.12423789119661044,
+    "long_only_sharpe": -0.21621517722473205,
+    "long_only_max_drawdown": -0.3958199168191746
+  },
+  "benchmark_spy_buy_and_hold_total_return": 0.7285238126968216,
+  "data_source": "yfinance (free): get_earnings_dates + daily prices",
+  "signal": "true EPS surprise (Reported - Estimate) / |Estimate|, NOT a proxy",
+  "entry_rule": "close of first trading day after earnings date (no lookahead)"
+}

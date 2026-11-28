@@ -1,0 +1,85 @@
+# universe_v2.txt - Factor Backtester v2 universe
+# Format: TICKER,SECTOR
+# 72 live names: v1's 32 large caps + 40 liquid mid caps.
+# Sectors are GICS, hardcoded here (not fetched) so the run is
+# reproducible and sector-neutral scoring does not depend on
+# yfinance's per-ticker info endpoint.
+#
+# Delisted names attempted and DROPPED (see README):
+# ATVI, TWTR, JNPR, ANSS - yfinance returns no price history for
+# them in this sandbox, so they cannot be backtested from free data.
+# HOLX also returned no history here (a feed gap, not a delisting)
+# and was replaced by DVA. That is the survivorship-bias problem
+# in miniature: free data simply does not give you dead companies.
+AAPL,Technology
+MSFT,Technology
+NVDA,Technology
+GOOGL,Communication Services
+AMZN,Consumer Discretionary
+META,Communication Services
+JPM,Financials
+BAC,Financials
+WMT,Consumer Staples
+HD,Consumer Discretionary
+UNH,Healthcare
+JNJ,Healthcare
+PG,Consumer Staples
+XOM,Energy
+CVX,Energy
+V,Financials
+MA,Financials
+AVGO,Technology
+ORCL,Technology
+CRM,Technology
+AMD,Technology
+NFLX,Communication Services
+COST,Consumer Staples
+ABBV,Healthcare
+LLY,Healthcare
+MRK,Healthcare
+PEP,Consumer Staples
+KO,Consumer Staples
+CSCO,Technology
+ACN,Technology
+TXN,Technology
+QCOM,Technology
+AKAM,Technology
+TER,Technology
+CDW,Technology
+KEYS,Technology
+NTAP,Technology
+CRL,Healthcare
+DVA,Healthcare
+IQV,Healthcare
+TECH,Healthcare
+UHS,Healthcare
+BRO,Financials
+CFG,Financials
+LPLA,Financials
+RF,Financials
+RJF,Financials
+CARR,Industrials
+EXPD,Industrials
+FAST,Industrials
+GWW,Industrials
+ODFL,Industrials
+ROL,Industrials
+BURL,Consumer Discretionary
+DECK,Consumer Discretionary
+LEN,Consumer Discretionary
+LULU,Consumer Discretionary
+ULTA,Consumer Discretionary
+SJM,Consumer Staples
+HRL,Consumer Staples
+KDP,Consumer Staples
+DVN,Energy
+EQT,Energy
+OVV,Energy
+AVY,Materials
+EMN,Materials
+NUE,Materials
+STLD,Materials
+AES,Utilities
+AEE,Utilities
+CMS,Utilities
+PPL,Utilities

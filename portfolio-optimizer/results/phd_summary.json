@@ -1,0 +1,551 @@
+{
+  "shrinkage_oos": [
+    {
+      "label": "MV-sample",
+      "months": 58,
+      "total_return": 0.5629,
+      "cagr": 0.0968,
+      "sharpe": 0.87,
+      "max_drawdown": -0.157,
+      "volatility": 0.1137,
+      "method": "MV-sample",
+      "turnover_pct_per_year": 127.4
+    },
+    {
+      "label": "MV-diag30",
+      "months": 58,
+      "total_return": 0.5675,
+      "cagr": 0.0975,
+      "sharpe": 0.88,
+      "max_drawdown": -0.1629,
+      "volatility": 0.1126,
+      "method": "MV-diag30",
+      "turnover_pct_per_year": 127.6
+    },
+    {
+      "label": "MV-LW",
+      "months": 58,
+      "total_return": 0.561,
+      "cagr": 0.0965,
+      "sharpe": 0.87,
+      "max_drawdown": -0.1582,
+      "volatility": 0.1131,
+      "method": "MV-LW",
+      "turnover_pct_per_year": 127.8
+    }
+  ],
+  "robust_oos": [
+    {
+      "label": "MV-LW-ridge2",
+      "months": 58,
+      "total_return": 0.6687,
+      "cagr": 0.1118,
+      "sharpe": 0.99,
+      "max_drawdown": -0.1896,
+      "volatility": 0.1141,
+      "method": "MV-LW-ridge2",
+      "turnover_pct_per_year": 91.7
+    },
+    {
+      "label": "MV-LW-mushrink",
+      "months": 58,
+      "total_return": 0.7942,
+      "cagr": 0.1286,
+      "sharpe": 0.99,
+      "max_drawdown": -0.1481,
+      "volatility": 0.1316,
+      "method": "MV-LW-mushrink",
+      "turnover_pct_per_year": 138.6
+    },
+    {
+      "label": "MV-LW-ridge2-mushrink",
+      "months": 58,
+      "total_return": 0.6692,
+      "cagr": 0.1118,
+      "sharpe": 0.99,
+      "max_drawdown": -0.1891,
+      "volatility": 0.1143,
+      "method": "MV-LW-ridge2-mushrink",
+      "turnover_pct_per_year": 92.0
+    }
+  ],
+  "weight_stability": [
+    {
+      "date": "2021-12-31",
+      "cov": "sample",
+      "mean_weight_std": 0.0125,
+      "mean_max_abs_weight_change": 0.0488,
+      "mean_weight_turnover_vs_base": 0.0856
+    },
+    {
+      "date": "2021-12-31",
+      "cov": "lw",
+      "mean_weight_std": 0.0138,
+      "mean_max_abs_weight_change": 0.0526,
+      "mean_weight_turnover_vs_base": 0.0987
+    },
+    {
+      "date": "2023-12-31",
+      "cov": "sample",
+      "mean_weight_std": 0.013,
+      "mean_max_abs_weight_change": 0.0525,
+      "mean_weight_turnover_vs_base": 0.0951
+    },
+    {
+      "date": "2023-12-31",
+      "cov": "lw",
+      "mean_weight_std": 0.0125,
+      "mean_max_abs_weight_change": 0.049,
+      "mean_weight_turnover_vs_base": 0.0907
+    },
+    {
+      "date": "2025-10-31",
+      "cov": "sample",
+      "mean_weight_std": 0.0116,
+      "mean_max_abs_weight_change": 0.0487,
+      "mean_weight_turnover_vs_base": 0.0838
+    },
+    {
+      "date": "2025-10-31",
+      "cov": "lw",
+      "mean_weight_std": 0.0119,
+      "mean_max_abs_weight_change": 0.0487,
+      "mean_weight_turnover_vs_base": 0.0887
+    }
+  ],
+  "black_litterman_oos": [
+    {
+      "label": "BL-VT",
+      "months": 58,
+      "total_return": 0.6927,
+      "cagr": 0.115,
+      "sharpe": 1.01,
+      "max_drawdown": -0.1634,
+      "volatility": 0.115,
+      "method": "BL-VT",
+      "turnover_pct_per_year": 163.5
+    }
+  ],
+  "mean_ledoit_wolf_delta_sampled": 0.06325048235994181,
+  "bootstrap": [
+    {
+      "sharpe_a": 1.02,
+      "sharpe_b": 1.17,
+      "diff": -0.15,
+      "ci_low": -0.43,
+      "ci_high": 0.27,
+      "p_value": 0.495,
+      "sharpe_a_ci": [
+        0.2,
+        2.28
+      ],
+      "sharpe_b_ci": [
+        0.41,
+        2.37
+      ],
+      "n_boot": 5000,
+      "block": 3,
+      "method": "paired block bootstrap",
+      "pair": "EQ-VT - EQ"
+    },
+    {
+      "sharpe_a": 1.03,
+      "sharpe_b": 1.17,
+      "diff": -0.13,
+      "ci_low": -0.44,
+      "ci_high": 0.23,
+      "p_value": 0.499,
+      "sharpe_a_ci": [
+        0.28,
+        2.2
+      ],
+      "sharpe_b_ci": [
+        0.41,
+        2.37
+      ],
+      "n_boot": 5000,
+      "block": 3,
+      "method": "paired block bootstrap",
+      "pair": "INVOL-VT - EQ"
+    },
+    {
+      "sharpe_a": 0.89,
+      "sharpe_b": 1.17,
+      "diff": -0.28,
+      "ci_low": -0.86,
+      "ci_high": 0.21,
+      "p_value": 0.263,
+      "sharpe_a_ci": [
+        0.27,
+        1.83
+      ],
+      "sharpe_b_ci": [
+        0.41,
+        2.37
+      ],
+      "n_boot": 5000,
+      "block": 3,
+      "method": "paired block bootstrap",
+      "pair": "MV-VT - EQ"
+    },
+    {
+      "sharpe_a": 1.12,
+      "sharpe_b": 1.17,
+      "diff": -0.05,
+      "ci_low": -0.42,
+      "ci_high": 0.32,
+      "p_value": 0.844,
+      "sharpe_a_ci": [
+        0.38,
+        2.25
+      ],
+      "sharpe_b_ci": [
+        0.41,
+        2.37
+      ],
+      "n_boot": 5000,
+      "block": 3,
+      "method": "paired block bootstrap",
+      "pair": "RP-VT - EQ"
+    },
+    {
+      "sharpe_a": 1.17,
+      "sharpe_b": 0.79,
+      "diff": 0.38,
+      "ci_low": 0.11,
+      "ci_high": 0.76,
+      "p_value": 0.006,
+      "sharpe_a_ci": [
+        0.41,
+        2.37
+      ],
+      "sharpe_b_ci": [
+        0.07,
+        1.76
+      ],
+      "n_boot": 5000,
+      "block": 3,
+      "method": "paired block bootstrap",
+      "pair": "EQ - SPY"
+    }
+  ],
+  "risk_measures": [
+    {
+      "months": 58,
+      "cagr": 0.1872,
+      "sharpe": 1.16,
+      "volatility": 0.1602,
+      "max_drawdown": -0.2546,
+      "var_5pct_monthly": -0.0569,
+      "cvar_5pct_monthly": -0.0847,
+      "downside_deviation_ann": 0.1568,
+      "sortino": 1.18,
+      "calmar": 0.74,
+      "worst_month": -0.0944,
+      "skew": -0.4,
+      "method": "EQ"
+    },
+    {
+      "months": 58,
+      "cagr": 0.1254,
+      "sharpe": 1.01,
+      "volatility": 0.1252,
+      "max_drawdown": -0.2222,
+      "var_5pct_monthly": -0.0518,
+      "cvar_5pct_monthly": -0.0735,
+      "downside_deviation_ann": 0.1309,
+      "sortino": 0.97,
+      "calmar": 0.56,
+      "worst_month": -0.0944,
+      "skew": -0.49,
+      "method": "EQ-VT"
+    },
+    {
+      "months": 58,
+      "cagr": 0.1164,
+      "sharpe": 1.02,
+      "volatility": 0.1143,
+      "max_drawdown": -0.1969,
+      "var_5pct_monthly": -0.0502,
+      "cvar_5pct_monthly": -0.0616,
+      "downside_deviation_ann": 0.1175,
+      "sortino": 1.0,
+      "calmar": 0.59,
+      "worst_month": -0.0686,
+      "skew": -0.45,
+      "method": "INVOL-VT"
+    },
+    {
+      "months": 58,
+      "cagr": 0.0975,
+      "sharpe": 0.88,
+      "volatility": 0.1126,
+      "max_drawdown": -0.1629,
+      "var_5pct_monthly": -0.0469,
+      "cvar_5pct_monthly": -0.0497,
+      "downside_deviation_ann": 0.1049,
+      "sortino": 0.95,
+      "calmar": 0.6,
+      "worst_month": -0.0516,
+      "skew": -0.11,
+      "method": "MV-VT"
+    },
+    {
+      "months": 58,
+      "cagr": 0.1267,
+      "sharpe": 1.11,
+      "volatility": 0.1141,
+      "max_drawdown": -0.1754,
+      "var_5pct_monthly": -0.0496,
+      "cvar_5pct_monthly": -0.057,
+      "downside_deviation_ann": 0.1065,
+      "sortino": 1.19,
+      "calmar": 0.72,
+      "worst_month": -0.0613,
+      "skew": -0.35,
+      "method": "RP-VT"
+    },
+    {
+      "months": 58,
+      "cagr": 0.1154,
+      "sharpe": 0.78,
+      "volatility": 0.1562,
+      "max_drawdown": -0.2393,
+      "var_5pct_monthly": -0.0614,
+      "cvar_5pct_monthly": -0.0876,
+      "downside_deviation_ann": 0.1543,
+      "sortino": 0.79,
+      "calmar": 0.48,
+      "worst_month": -0.0924,
+      "skew": -0.23,
+      "method": "SPY"
+    },
+    {
+      "months": 58,
+      "cagr": 0.0968,
+      "sharpe": 0.87,
+      "volatility": 0.1137,
+      "max_drawdown": -0.157,
+      "var_5pct_monthly": -0.0435,
+      "cvar_5pct_monthly": -0.0497,
+      "downside_deviation_ann": 0.104,
+      "sortino": 0.95,
+      "calmar": 0.62,
+      "worst_month": -0.0514,
+      "skew": -0.02,
+      "method": "MV-sample"
+    },
+    {
+      "months": 58,
+      "cagr": 0.0975,
+      "sharpe": 0.88,
+      "volatility": 0.1126,
+      "max_drawdown": -0.1629,
+      "var_5pct_monthly": -0.0469,
+      "cvar_5pct_monthly": -0.0497,
+      "downside_deviation_ann": 0.1049,
+      "sortino": 0.95,
+      "calmar": 0.6,
+      "worst_month": -0.0516,
+      "skew": -0.11,
+      "method": "MV-diag30"
+    },
+    {
+      "months": 58,
+      "cagr": 0.0965,
+      "sharpe": 0.87,
+      "volatility": 0.1131,
+      "max_drawdown": -0.1582,
+      "var_5pct_monthly": -0.0436,
+      "cvar_5pct_monthly": -0.0495,
+      "downside_deviation_ann": 0.104,
+      "sortino": 0.95,
+      "calmar": 0.61,
+      "worst_month": -0.051,
+      "skew": -0.04,
+      "method": "MV-LW"
+    },
+    {
+      "months": 58,
+      "cagr": 0.1118,
+      "sharpe": 0.99,
+      "volatility": 0.1141,
+      "max_drawdown": -0.1896,
+      "var_5pct_monthly": -0.0517,
+      "cvar_5pct_monthly": -0.0628,
+      "downside_deviation_ann": 0.111,
+      "sortino": 1.02,
+      "calmar": 0.59,
+      "worst_month": -0.0716,
+      "skew": -0.38,
+      "method": "MV-LW-ridge2"
+    },
+    {
+      "months": 58,
+      "cagr": 0.1286,
+      "sharpe": 0.99,
+      "volatility": 0.1316,
+      "max_drawdown": -0.1481,
+      "var_5pct_monthly": -0.0443,
+      "cvar_5pct_monthly": -0.0492,
+      "downside_deviation_ann": 0.1116,
+      "sortino": 1.16,
+      "calmar": 0.87,
+      "worst_month": -0.0508,
+      "skew": 0.22,
+      "method": "MV-LW-mushrink"
+    },
+    {
+      "months": 58,
+      "cagr": 0.1118,
+      "sharpe": 0.99,
+      "volatility": 0.1143,
+      "max_drawdown": -0.1891,
+      "var_5pct_monthly": -0.0515,
+      "cvar_5pct_monthly": -0.0628,
+      "downside_deviation_ann": 0.1111,
+      "sortino": 1.02,
+      "calmar": 0.59,
+      "worst_month": -0.0711,
+      "skew": -0.37,
+      "method": "MV-LW-ridge2-mushrink"
+    },
+    {
+      "months": 58,
+      "cagr": 0.115,
+      "sharpe": 1.01,
+      "volatility": 0.115,
+      "max_drawdown": -0.1634,
+      "var_5pct_monthly": -0.0471,
+      "cvar_5pct_monthly": -0.0522,
+      "downside_deviation_ann": 0.1096,
+      "sortino": 1.06,
+      "calmar": 0.7,
+      "worst_month": -0.0555,
+      "skew": -0.22,
+      "method": "BL-VT"
+    }
+  ],
+  "sensitivity": [
+    {
+      "parameter": "lookback_days",
+      "value": 126,
+      "method": "EQ-VT",
+      "cagr": 0.1387,
+      "sharpe": 1.17,
+      "max_drawdown": -0.1423
+    },
+    {
+      "parameter": "lookback_days",
+      "value": 126,
+      "method": "RP-VT",
+      "cagr": 0.1171,
+      "sharpe": 1.03,
+      "max_drawdown": -0.1379
+    },
+    {
+      "parameter": "lookback_days",
+      "value": 504,
+      "method": "EQ-VT",
+      "cagr": 0.1376,
+      "sharpe": 1.18,
+      "max_drawdown": -0.1569
+    },
+    {
+      "parameter": "lookback_days",
+      "value": 504,
+      "method": "RP-VT",
+      "cagr": 0.1277,
+      "sharpe": 1.13,
+      "max_drawdown": -0.1494
+    },
+    {
+      "parameter": "cost_bps",
+      "value": 0,
+      "method": "EQ-VT",
+      "cagr": 0.1247,
+      "sharpe": 1.04,
+      "max_drawdown": -0.1675
+    },
+    {
+      "parameter": "cost_bps",
+      "value": 0,
+      "method": "RP-VT",
+      "cagr": 0.121,
+      "sharpe": 1.08,
+      "max_drawdown": -0.1396
+    },
+    {
+      "parameter": "cost_bps",
+      "value": 25,
+      "method": "EQ-VT",
+      "cagr": 0.1223,
+      "sharpe": 1.02,
+      "max_drawdown": -0.1693
+    },
+    {
+      "parameter": "cost_bps",
+      "value": 25,
+      "method": "RP-VT",
+      "cagr": 0.1179,
+      "sharpe": 1.06,
+      "max_drawdown": -0.1408
+    },
+    {
+      "parameter": "target_vol",
+      "value": "0.1",
+      "method": "EQ-VT",
+      "cagr": 0.1034,
+      "sharpe": 1.09,
+      "max_drawdown": -0.1217
+    },
+    {
+      "parameter": "target_vol",
+      "value": "0.1",
+      "method": "RP-VT",
+      "cagr": 0.1319,
+      "sharpe": 1.21,
+      "max_drawdown": -0.1164
+    },
+    {
+      "parameter": "target_vol",
+      "value": "0.2",
+      "method": "EQ-VT",
+      "cagr": 0.1352,
+      "sharpe": 1.05,
+      "max_drawdown": -0.1921
+    },
+    {
+      "parameter": "target_vol",
+      "value": "0.2",
+      "method": "RP-VT",
+      "cagr": 0.1303,
+      "sharpe": 1.1,
+      "max_drawdown": -0.1433
+    },
+    {
+      "parameter": "target_vol",
+      "value": "None",
+      "method": "EQ-VT",
+      "cagr": 0.1872,
+      "sharpe": 1.16,
+      "max_drawdown": -0.2174
+    },
+    {
+      "parameter": "target_vol",
+      "value": "None",
+      "method": "RP-VT",
+      "cagr": 0.1575,
+      "sharpe": 1.14,
+      "max_drawdown": -0.1646
+    }
+  ],
+  "frontier_points": 25,
+  "methods": "Paired block bootstrap (block=3, seed=42). Frontier is ex-post / hindsight. BL: tau=0.05, risk aversion 2.5, view +4%/yr top-5 minus bottom-5.",
+  "untested": [
+    "Ex-ante efficient frontier tracking (frontier portfolios held forward month by month) - the frontier here is ex-post only.",
+    "Jobson-Korkie / Ledoit-Wolf asymptotic Sharpe test - bootstrap used instead, labelled as such.",
+    "Black-Litterman with market-cap equilibrium from a broader market portfolio (here: market caps of the 20 held stocks only).",
+    "Shrinkage of expected returns beyond the 50% mu-shrink tested."
+  ]
+}

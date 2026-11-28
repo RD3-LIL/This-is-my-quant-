@@ -1,0 +1,32 @@
+# Quant Lab root .gitignore.
+# The rule: source code and small result CSVs / JSONs go to GitHub.
+# Anything big, binary, generated, or machine-specific stays local.
+# This is what keeps the push to RD3-LIL/This-is-my-quant- small.
+
+# Python virtual environments (hundreds of MB, rebuild with pip)
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Downloaded data caches (144 MB in factor-backtester alone, refetchable)
+data/cache/
+**/data/cache/
+
+# Binary / generated artefacts (the PNG cannot go through the
+# GitHub snapshot push anyway, it only accepts UTF-8 text)
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+# Local run state: yesterday's holdings, for the daily "what changed"
+# comparison. It is regenerated every run; it does not belong in git.
+# (results/daily_state.json is the exception in run_daily.py's own
+# logic: it is written locally, never committed.)
+results/daily_state.json
+
+# OS / editor noise
+.DS_Store
+*.tmp
+*.log

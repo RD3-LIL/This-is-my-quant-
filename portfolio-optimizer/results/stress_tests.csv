@@ -1,0 +1,20 @@
+scenario,method,loss_pct,loss_usd_on_1m,max_drawdown_in_window,detail
+2022 replay: 2022 H1 (Jan-Jun),EQ,-0.216,-216017.0,-0.216,"Realised monthly returns, net of 10 bps costs. No simulation."
+2022 replay: 2022 H1 (Jan-Jun),EQ-VT,-0.2101,-210111.0,-0.2101,"Realised monthly returns, net of 10 bps costs. No simulation."
+2022 replay: 2022 H1 (Jan-Jun),INVOL-VT,-0.1766,-176594.0,-0.1766,"Realised monthly returns, net of 10 bps costs. No simulation."
+2022 replay: 2022 H1 (Jan-Jun),MV-VT,-0.1194,-119411.0,-0.1194,"Realised monthly returns, net of 10 bps costs. No simulation."
+2022 replay: 2022 H1 (Jan-Jun),RP-VT,-0.1557,-155653.0,-0.1557,"Realised monthly returns, net of 10 bps costs. No simulation."
+2022 replay: 2022 H1 (Jan-Jun),SPY,-0.1998,-199813.0,-0.1998,"Realised monthly returns, net of 10 bps costs. No simulation."
+2022 replay: 2022 full year,EQ,-0.1625,-162515.0,-0.2546,"Realised monthly returns, net of 10 bps costs. No simulation."
+2022 replay: 2022 full year,EQ-VT,-0.1856,-185580.0,-0.2222,"Realised monthly returns, net of 10 bps costs. No simulation."
+2022 replay: 2022 full year,INVOL-VT,-0.1476,-147553.0,-0.1969,"Realised monthly returns, net of 10 bps costs. No simulation."
+2022 replay: 2022 full year,MV-VT,-0.0944,-94374.0,-0.1629,"Realised monthly returns, net of 10 bps costs. No simulation."
+2022 replay: 2022 full year,RP-VT,-0.1166,-116609.0,-0.1754,"Realised monthly returns, net of 10 bps costs. No simulation."
+2022 replay: 2022 full year,SPY,-0.1818,-181754.0,-0.2393,"Realised monthly returns, net of 10 bps costs. No simulation."
+Vol spike x2: 1-day VaR 95%,TARGET (today),-0.0199,-19889.0,,"Volatility doubled (demeaned daily returns x2, last 252 days). Base 1-day VaR 95% was -0.96%."
+Vol spike x2: 1-day CVaR 95%,TARGET (today),-0.0294,-29438.0,,Same stressed window. Base 1-day CVaR 95% was -1.43%.
+Vol spike x2: 21-day VaR 95% (sqrt-time approx),TARGET (today),-0.0911,-91142.0,,"21-day = 1-day x sqrt(21). Approximation, not a simulation."
+Vol spike x2: 21-day CVaR 95% (sqrt-time approx),TARGET (today),-0.1349,-134900.0,,"21-day = 1-day x sqrt(21). Approximation, not a simulation."
+Top 3 holdings gap down 20%,TARGET (today),-0.058,-58020.0,,"Top 3 are V, JNJ, PEP (29.0% of book). Others unchanged."
+Top holding gaps down 20%,TARGET (today),-0.0193,-19340.0,,Top holding is V at 9.7%. Others unchanged.
+Largest sector (Tech) down 15%,TARGET (today),-0.0393,-39300.0,,Tech is 26.2% of the book. Others unchanged.

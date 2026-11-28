@@ -1,0 +1,233 @@
+{
+  "universe": [
+    "AAPL",
+    "MSFT",
+    "NVDA",
+    "GOOGL",
+    "AMZN",
+    "META",
+    "JPM",
+    "BAC",
+    "WMT",
+    "HD",
+    "UNH",
+    "JNJ",
+    "PG",
+    "XOM",
+    "CVX",
+    "V",
+    "MA",
+    "AVGO",
+    "ORCL",
+    "CRM",
+    "AMD",
+    "NFLX",
+    "COST",
+    "ABBV",
+    "LLY",
+    "MRK",
+    "PEP",
+    "KO",
+    "CSCO",
+    "ACN",
+    "TXN",
+    "QCOM"
+  ],
+  "top_n": 20,
+  "cost_bps_per_dollar_traded": 10,
+  "target_vol": 0.15,
+  "vol_target_on": true,
+  "max_weight_mv": 0.1,
+  "sector_cap_mv": 0.3,
+  "rp_max_weight": 0.15,
+  "lookback_days": 252,
+  "months": 115,
+  "rebalances": 115,
+  "mv_fallbacks_to_invol": 0,
+  "rp_fallbacks_to_invol": 0,
+  "drawdown_brake_triggers_total": 8,
+  "avg_exposure": {
+    "EQ-VT": 0.918,
+    "INVOL-VT": 0.94,
+    "MV-VT": 0.959,
+    "RP-VT": 0.946
+  },
+  "avg_annual_turnover_pct": {
+    "EQ": 74.6,
+    "EQ-VT": 79.4,
+    "INVOL-VT": 91.8,
+    "MV-VT": 127.6,
+    "RP-VT": 100.6
+  },
+  "comparison": {
+    "full": {
+      "EQ": {
+        "label": "full EQ",
+        "months": 115,
+        "total_return": 5.8406,
+        "cagr": 0.2222,
+        "sharpe": 1.34,
+        "max_drawdown": -0.2546,
+        "volatility": 0.1608
+      },
+      "EQ-VT": {
+        "label": "full EQ-VT",
+        "months": 115,
+        "total_return": 2.6611,
+        "cagr": 0.145,
+        "sharpe": 1.12,
+        "max_drawdown": -0.2222,
+        "volatility": 0.129
+      },
+      "INVOL-VT": {
+        "label": "full INVOL-VT",
+        "months": 115,
+        "total_return": 2.309,
+        "cagr": 0.133,
+        "sharpe": 1.1,
+        "max_drawdown": -0.1969,
+        "volatility": 0.1213
+      },
+      "MV-VT": {
+        "label": "full MV-VT",
+        "months": 115,
+        "total_return": 1.9594,
+        "cagr": 0.1199,
+        "sharpe": 1.05,
+        "max_drawdown": -0.1629,
+        "volatility": 0.1149
+      },
+      "RP-VT": {
+        "label": "full RP-VT",
+        "months": 115,
+        "total_return": 2.4661,
+        "cagr": 0.1385,
+        "sharpe": 1.15,
+        "max_drawdown": -0.1754,
+        "volatility": 0.1198
+      },
+      "SPY": {
+        "label": "full SPY",
+        "months": 115,
+        "total_return": 2.7156,
+        "cagr": 0.1468,
+        "sharpe": 0.96,
+        "max_drawdown": -0.2393,
+        "volatility": 0.156
+      }
+    },
+    "in_sample": {
+      "EQ": {
+        "label": "in_sample EQ",
+        "months": 57,
+        "total_return": 1.9849,
+        "cagr": 0.2589,
+        "sharpe": 1.51,
+        "max_drawdown": -0.1709,
+        "volatility": 0.1624
+      },
+      "EQ-VT": {
+        "label": "in_sample EQ-VT",
+        "months": 57,
+        "total_return": 1.0682,
+        "cagr": 0.1653,
+        "sharpe": 1.22,
+        "max_drawdown": -0.1709,
+        "volatility": 0.1336
+      },
+      "INVOL-VT": {
+        "label": "in_sample INVOL-VT",
+        "months": 57,
+        "total_return": 0.9432,
+        "cagr": 0.1501,
+        "sharpe": 1.16,
+        "max_drawdown": -0.1766,
+        "volatility": 0.1288
+      },
+      "MV-VT": {
+        "label": "in_sample MV-VT",
+        "months": 57,
+        "total_return": 0.888,
+        "cagr": 0.1432,
+        "sharpe": 1.2,
+        "max_drawdown": -0.161,
+        "volatility": 0.1178
+      },
+      "RP-VT": {
+        "label": "in_sample RP-VT",
+        "months": 57,
+        "total_return": 0.9475,
+        "cagr": 0.1506,
+        "sharpe": 1.18,
+        "max_drawdown": -0.1753,
+        "volatility": 0.1263
+      },
+      "SPY": {
+        "label": "in_sample SPY",
+        "months": 57,
+        "total_return": 1.1918,
+        "cagr": 0.1796,
+        "sharpe": 1.14,
+        "max_drawdown": -0.1945,
+        "volatility": 0.1566
+      }
+    },
+    "out_of_sample": {
+      "EQ": {
+        "label": "out_of_sample EQ",
+        "months": 58,
+        "total_return": 1.2918,
+        "cagr": 0.1872,
+        "sharpe": 1.16,
+        "max_drawdown": -0.2546,
+        "volatility": 0.1602
+      },
+      "EQ-VT": {
+        "label": "out_of_sample EQ-VT",
+        "months": 58,
+        "total_return": 0.7702,
+        "cagr": 0.1254,
+        "sharpe": 1.01,
+        "max_drawdown": -0.2222,
+        "volatility": 0.1252
+      },
+      "INVOL-VT": {
+        "label": "out_of_sample INVOL-VT",
+        "months": 58,
+        "total_return": 0.7028,
+        "cagr": 0.1164,
+        "sharpe": 1.02,
+        "max_drawdown": -0.1969,
+        "volatility": 0.1143
+      },
+      "MV-VT": {
+        "label": "out_of_sample MV-VT",
+        "months": 58,
+        "total_return": 0.5675,
+        "cagr": 0.0975,
+        "sharpe": 0.88,
+        "max_drawdown": -0.1629,
+        "volatility": 0.1126
+      },
+      "RP-VT": {
+        "label": "out_of_sample RP-VT",
+        "months": 58,
+        "total_return": 0.7798,
+        "cagr": 0.1267,
+        "sharpe": 1.11,
+        "max_drawdown": -0.1754,
+        "volatility": 0.1141
+      },
+      "SPY": {
+        "label": "out_of_sample SPY",
+        "months": 58,
+        "total_return": 0.6952,
+        "cagr": 0.1154,
+        "sharpe": 0.78,
+        "max_drawdown": -0.2393,
+        "volatility": 0.1562
+      }
+    }
+  },
+  "verdict": "Out of sample, the best Sharpe was EQ (1.16, CAGR 18.7%, max drawdown -21.7%), vs equal weight (1.16, CAGR 18.7%, drawdown -21.7%) and SPY (0.78, CAGR 11.5%, drawdown -20.2%). Sizing by risk did NOT beat plain equal weight on Sharpe out of sample. The extra complexity bought nothing here, which is itself a useful result: do not pay for complexity that does not earn. The smallest out-of-sample drawdown was MV-VT (-14.0%); equal weight fell -21.7%. Vol targeting trades return for a smoother ride, and the table shows exactly what that trade cost."
+}

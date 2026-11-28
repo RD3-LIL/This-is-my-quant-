@@ -1,0 +1,112 @@
+{
+  "median_adv_usd": 402457913,
+  "median_daily_vol": 0.0213,
+  "smallest_adv": {
+    "ticker": "EMN",
+    "usd": 82778643
+  },
+  "annual_turnover": 1.503,
+  "base_cost_bps": 10.0,
+  "model": "impact_bps = 10000 * Y * sigma_daily * sqrt(Q/ADV), Y in {0.25, 0.5, 1.0}; total cost = 10 bps base + impact",
+  "rows": [
+    {
+      "fund_usd": 1000000,
+      "Y": 0.25,
+      "trade_per_name_usd": 6262,
+      "impact_bps": 0.21,
+      "effective_cost_bps": 10.21,
+      "cagr": 0.1983,
+      "excess_cagr_vs_spy": 0.0515,
+      "sharpe": 1.16,
+      "max_drawdown": -0.2171
+    },
+    {
+      "fund_usd": 1000000,
+      "Y": 0.5,
+      "trade_per_name_usd": 6262,
+      "impact_bps": 0.42,
+      "effective_cost_bps": 10.42,
+      "cagr": 0.1982,
+      "excess_cagr_vs_spy": 0.0514,
+      "sharpe": 1.16,
+      "max_drawdown": -0.2171
+    },
+    {
+      "fund_usd": 1000000,
+      "Y": 1.0,
+      "trade_per_name_usd": 6262,
+      "impact_bps": 0.84,
+      "effective_cost_bps": 10.84,
+      "cagr": 0.1982,
+      "excess_cagr_vs_spy": 0.0514,
+      "sharpe": 1.16,
+      "max_drawdown": -0.2171
+    },
+    {
+      "fund_usd": 10000000,
+      "Y": 0.25,
+      "trade_per_name_usd": 62625,
+      "impact_bps": 0.66,
+      "effective_cost_bps": 10.66,
+      "cagr": 0.1982,
+      "excess_cagr_vs_spy": 0.0514,
+      "sharpe": 1.16,
+      "max_drawdown": -0.2171
+    },
+    {
+      "fund_usd": 10000000,
+      "Y": 0.5,
+      "trade_per_name_usd": 62625,
+      "impact_bps": 1.33,
+      "effective_cost_bps": 11.33,
+      "cagr": 0.1981,
+      "excess_cagr_vs_spy": 0.0513,
+      "sharpe": 1.16,
+      "max_drawdown": -0.2172
+    },
+    {
+      "fund_usd": 10000000,
+      "Y": 1.0,
+      "trade_per_name_usd": 62625,
+      "impact_bps": 2.65,
+      "effective_cost_bps": 12.65,
+      "cagr": 0.1978,
+      "excess_cagr_vs_spy": 0.051,
+      "sharpe": 1.15,
+      "max_drawdown": -0.2173
+    },
+    {
+      "fund_usd": 100000000,
+      "Y": 0.25,
+      "trade_per_name_usd": 626250,
+      "impact_bps": 2.1,
+      "effective_cost_bps": 12.1,
+      "cagr": 0.1979,
+      "excess_cagr_vs_spy": 0.0511,
+      "sharpe": 1.15,
+      "max_drawdown": -0.2173
+    },
+    {
+      "fund_usd": 100000000,
+      "Y": 0.5,
+      "trade_per_name_usd": 626250,
+      "impact_bps": 4.2,
+      "effective_cost_bps": 14.2,
+      "cagr": 0.1976,
+      "excess_cagr_vs_spy": 0.0508,
+      "sharpe": 1.15,
+      "max_drawdown": -0.2175
+    },
+    {
+      "fund_usd": 100000000,
+      "Y": 1.0,
+      "trade_per_name_usd": 626250,
+      "impact_bps": 8.4,
+      "effective_cost_bps": 18.4,
+      "cagr": 0.1968,
+      "excess_cagr_vs_spy": 0.05,
+      "sharpe": 1.15,
+      "max_drawdown": -0.218
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+Signal date: 2026-11-27 (last trading day in free data)
+Eligible stocks scored: 72 of 72
+Turnover vs last month's top 20: 3 new names (15% churn)
+
+TOP 20 BY SECTOR-NEUTRAL MODEL SCORE (equal weight 5.0% each)
+----------------------------------------------------------------------------------------------------
+Ticker Sector                    SN  v1  6F  Q G V M R (sector-neutral) Why it scored high
+DVN    Energy                    87  80  83  4 4 5 5 3                      Valuation (cheap on earnings yield vs its sector) (5/5); Moat (durable margins and returns) (5/5)
+EQT    Energy                    87  73  69  4 4 5 4 4                      Valuation (cheap on earnings yield vs its sector) (5/5); Risk (low debt, calm price moves) (4/5)
+MRK    Healthcare                87  77  80  4 4 5 4 4                      Valuation (cheap on earnings yield vs its sector) (5/5); Risk (low debt, calm price moves) (4/5)
+MSFT   Technology                87  77  71  4 4 4 5 5                      Risk (low debt, calm price moves) (5/5); Moat (durable margins and returns) (5/5)
+DECK   Consumer Discretionary    83  83  77  4 4 5 5 2                      Valuation (cheap on earnings yield vs its sector) (5/5); Moat (durable margins and returns) (5/5)
+OVV    Energy                    83  80  83  4 4 5 4 3                      Valuation (cheap on earnings yield vs its sector) (5/5); Quality (profit turns into cash, good ROA) (4/5)
+RF     Financials                80  70  69  3 4 5 3 4                      Valuation (cheap on earnings yield vs its sector) (5/5); Risk (low debt, calm price moves) (4/5)
+CRM    Technology                80  63  57  4 4 5 2 4                      Valuation (cheap on earnings yield vs its sector) (5/5); Risk (low debt, calm price moves) (4/5)
+JNJ    Healthcare                80  77  80  4 2 4 5 5                      Risk (low debt, calm price moves) (5/5); Moat (durable margins and returns) (5/5)
+ULTA   Consumer Discretionary    80  77  74  4 4 4 4 4                      Valuation (cheap on earnings yield vs its sector) (4/5); Risk (low debt, calm price moves) (4/5)
+DVA    Healthcare                77  77  80  4 4 5 3 2                      Valuation (cheap on earnings yield vs its sector) (5/5); Quality (profit turns into cash, good ROA) (4/5)
+LULU   Consumer Discretionary    77  77  69  4 2 5 5 2                      Valuation (cheap on earnings yield vs its sector) (5/5); Moat (durable margins and returns) (5/5)
+KDP    Consumer Staples          77  63  63  2 4 5 3 4                      Valuation (cheap on earnings yield vs its sector) (5/5); Risk (low debt, calm price moves) (4/5)
+GOOGL  Communication Services    77  80  80  4 4 3 5 4                      Moat (durable margins and returns) (5/5); Risk (low debt, calm price moves) (4/5)
+PG     Consumer Staples          77  70  66  4 2 4 5 4                      Moat (durable margins and returns) (5/5); Valuation (cheap on earnings yield vs its sector) (4/5)
+V      Financials                77  80  77  4 4 3 5 4                      Moat (durable margins and returns) (5/5); Risk (low debt, calm price moves) (4/5)
+XOM    Energy                    77  67  71  4 4 3 4 5                      Risk (low debt, calm price moves) (5/5); Quality (profit turns into cash, good ROA) (4/5)
+KO     Consumer Staples          77  57  60  4 4 3 5 4                      Moat (durable margins and returns) (5/5); Risk (low debt, calm price moves) (4/5)
+AES    Utilities                 73  73  71  3 4 5 1 4                      Valuation (cheap on earnings yield vs its sector) (5/5); Risk (low debt, calm price moves) (4/5)
+QCOM   Technology                73  77  74  3 3 5 4 2                      Valuation (cheap on earnings yield vs its sector) (5/5); Moat (durable margins and returns) (4/5)
+----------------------------------------------------------------------------------------------------
+
+RISK MANAGER FLAGS
+  AMBER: single-name weight 5.0% sits exactly on the 5% cap (top 20 equal weight). No room for a bigger bet.
+  OK: largest sector Energy is 20% of picks.
+  Concentration (Herfindahl of sector weights): 0.15 (1.0 = one sector, 0.10 = perfectly spread across 10 sectors).
+  Sector mix of picks: Energy 4, Healthcare 3, Technology 3, Consumer Discretionary 3, Consumer Staples 3, Financials 2, Communication Services 1, Utilities 1
+
+How to read this: SN is the sector-neutral score (0-100), v1 is the original five-factor score, 6F adds standalone momentum. A stock can rank top 20 on SN and middling on v1 when its sector as a whole looks expensive; that is the sector-neutral adjustment doing its job, not an error.
+Not investment advice. Free-data screen, monthly rebalance in the backtest; these are today's ranks, not a trade list.

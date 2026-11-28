@@ -1,0 +1,6 @@
+total_return_pct,sharpe,max_drawdown_pct,win_rate_pct,pair,sector,in_sample_p,trades,half_life_days
+-2.0,-0.52,-3.27,45.3,MA/V,Finance,0.0334,2,20.9
+-0.06,0.01,-3.33,49.1,JPM/MA,Finance,0.056,2,17.0
+2.14,0.17,-14.52,49.3,AMZN/META,Tech,0.0601,8,17.5
+7.86,0.63,-4.1,52.4,AMZN/GOOGL,Tech,0.0629,3,19.1
+-7.95,-0.75,-8.52,46.7,JPM/V,Finance,0.1078,3,20.9
