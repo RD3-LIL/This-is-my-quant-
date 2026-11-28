@@ -1,0 +1,462 @@
+[
+  {
+    "ticker": "ATVI",
+    "rows": 0,
+    "first": "",
+    "last": "",
+    "status": "error",
+    "error": "Failed to perform, curl: (28) Operation timed out after 30001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+    "group": "dead_acquired",
+    "note": "Acquired by Microsoft, Oct 2023"
+  },
+  {
+    "ticker": "TWTR",
+    "rows": 0,
+    "first": "",
+    "last": "",
+    "status": "error",
+    "error": "Failed to perform, curl: (28) Operation timed out after 30001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+    "group": "dead_acquired",
+    "note": "Taken private by Musk, Nov 2022"
+  },
+  {
+    "ticker": "JNPR",
+    "rows": 0,
+    "first": "",
+    "last": "",
+    "status": "empty",
+    "error": "",
+    "group": "dead_acquired",
+    "note": "Acquired by HPE, Jul 2025"
+  },
+  {
+    "ticker": "ANSS",
+    "rows": 0,
+    "first": "",
+    "last": "",
+    "status": "empty",
+    "error": "",
+    "group": "dead_acquired",
+    "note": "Acquired by Synopsys, Jul 2025"
+  },
+  {
+    "ticker": "MON",
+    "rows": 0,
+    "first": "",
+    "last": "",
+    "status": "empty",
+    "error": "",
+    "group": "dead_acquired",
+    "note": "Bayer acquired Monsanto, Jun 2018"
+  },
+  {
+    "ticker": "TWX",
+    "rows": 0,
+    "first": "",
+    "last": "",
+    "status": "empty",
+    "error": "",
+    "group": "dead_acquired",
+    "note": "AT&T acquired Time Warner, Jun 2018"
+  },
+  {
+    "ticker": "CELG",
+    "rows": 0,
+    "first": "",
+    "last": "",
+    "status": "empty",
+    "error": "",
+    "group": "dead_acquired",
+    "note": "BMS acquired Celgene, Nov 2019"
+  },
+  {
+    "ticker": "AGN",
+    "rows": 0,
+    "first": "",
+    "last": "",
+    "status": "empty",
+    "error": "",
+    "group": "dead_acquired",
+    "note": "AbbVie acquired Allergan, May 2020"
+  },
+  {
+    "ticker": "ABMD",
+    "rows": 0,
+    "first": "",
+    "last": "",
+    "status": "empty",
+    "error": "",
+    "group": "dead_acquired",
+    "note": "J&J acquired Abiomed, Dec 2022"
+  },
+  {
+    "ticker": "XLNX",
+    "rows": 0,
+    "first": "",
+    "last": "",
+    "status": "empty",
+    "error": "",
+    "group": "dead_acquired",
+    "note": "AMD acquired Xilinx, Feb 2022"
+  },
+  {
+    "ticker": "CERN",
+    "rows": 0,
+    "first": "",
+    "last": "",
+    "status": "empty",
+    "error": "",
+    "group": "dead_acquired",
+    "note": "Oracle acquired Cerner, Jun 2022"
+  },
+  {
+    "ticker": "INFO",
+    "rows": 535,
+    "first": "2024-10-10",
+    "last": "2026-11-27",
+    "status": "ok",
+    "error": "",
+    "group": "dead_acquired",
+    "note": "S&P Global acquired IHS Markit, Mar 2022"
+  },
+  {
+    "ticker": "AET",
+    "rows": 0,
+    "first": "",
+    "last": "",
+    "status": "empty",
+    "error": "",
+    "group": "dead_acquired",
+    "note": "CVS acquired Aetna, Dec 2018"
+  },
+  {
+    "ticker": "ESRX",
+    "rows": 0,
+    "first": "",
+    "last": "",
+    "status": "empty",
+    "error": "",
+    "group": "dead_acquired",
+    "note": "Cigna acquired Express Scripts, Dec 2018"
+  },
+  {
+    "ticker": "RHT",
+    "rows": 0,
+    "first": "",
+    "last": "",
+    "status": "empty",
+    "error": "",
+    "group": "dead_acquired",
+    "note": "IBM acquired Red Hat, Jul 2019"
+  },
+  {
+    "ticker": "CA",
+    "rows": 0,
+    "first": "",
+    "last": "",
+    "status": "empty",
+    "error": "",
+    "group": "dead_acquired",
+    "note": "Broadcom acquired CA Technologies, Nov 2018"
+  },
+  {
+    "ticker": "ANDV",
+    "rows": 0,
+    "first": "",
+    "last": "",
+    "status": "empty",
+    "error": "",
+    "group": "dead_acquired",
+    "note": "Marathon acquired Andeavor, Oct 2018"
+  },
+  {
+    "ticker": "DPS",
+    "rows": 0,
+    "first": "",
+    "last": "",
+    "status": "empty",
+    "error": "",
+    "group": "dead_acquired",
+    "note": "Keurig acquired Dr Pepper Snapple, Jul 2018"
+  },
+  {
+    "ticker": "WFM",
+    "rows": 0,
+    "first": "",
+    "last": "",
+    "status": "empty",
+    "error": "",
+    "group": "dead_acquired",
+    "note": "Amazon acquired Whole Foods, Aug 2017"
+  },
+  {
+    "ticker": "LVLT",
+    "rows": 0,
+    "first": "",
+    "last": "",
+    "status": "empty",
+    "error": "",
+    "group": "dead_acquired",
+    "note": "CenturyLink acquired Level 3, Oct 2017"
+  },
+  {
+    "ticker": "SPLS",
+    "rows": 218,
+    "first": "2026-01-16",
+    "last": "2026-11-27",
+    "status": "ok",
+    "error": "",
+    "group": "dead_acquired",
+    "note": "Sycamore acquired Staples, Sep 2017"
+  },
+  {
+    "ticker": "HOLX",
+    "rows": 0,
+    "first": "",
+    "last": "",
+    "status": "empty",
+    "error": "",
+    "group": "dead_acquired",
+    "note": "Blackstone/TPG acquired Hologic, Apr 2026"
+  },
+  {
+    "ticker": "SIVB",
+    "rows": 0,
+    "first": "",
+    "last": "",
+    "status": "empty",
+    "error": "",
+    "group": "failed",
+    "note": "SVB Financial, FDIC receivership Mar 2023"
+  },
+  {
+    "ticker": "SBNY",
+    "rows": 574,
+    "first": "2024-08-15",
+    "last": "2026-11-27",
+    "status": "ok",
+    "error": "",
+    "group": "failed",
+    "note": "Signature Bank, FDIC receivership Mar 2023"
+  },
+  {
+    "ticker": "FRC",
+    "rows": 0,
+    "first": "",
+    "last": "",
+    "status": "empty",
+    "error": "",
+    "group": "failed",
+    "note": "First Republic, FDIC receivership May 2023"
+  },
+  {
+    "ticker": "M",
+    "rows": 8765,
+    "first": "1992-02-05",
+    "last": "2026-11-27",
+    "status": "ok",
+    "error": "",
+    "group": "demoted_trading",
+    "note": "Macy's, removed Apr 2020, still trading"
+  },
+  {
+    "ticker": "KSS",
+    "rows": 8693,
+    "first": "1992-05-19",
+    "last": "2026-11-27",
+    "status": "ok",
+    "error": "",
+    "group": "demoted_trading",
+    "note": "Kohl's, removed Sep 2020, still trading"
+  },
+  {
+    "ticker": "LUMN",
+    "rows": 11771,
+    "first": "1980-03-17",
+    "last": "2026-11-27",
+    "status": "ok",
+    "error": "",
+    "group": "demoted_trading",
+    "note": "Lumen, removed Mar 2023, still trading"
+  },
+  {
+    "ticker": "GPS",
+    "rows": 0,
+    "first": "",
+    "last": "",
+    "status": "empty",
+    "error": "",
+    "group": "demoted_trading",
+    "note": "Gap, removed Feb 2022, still trading"
+  },
+  {
+    "ticker": "PVH",
+    "rows": 11771,
+    "first": "1980-03-17",
+    "last": "2026-11-27",
+    "status": "ok",
+    "error": "",
+    "group": "demoted_trading",
+    "note": "PVH, removed Sep 2022, still trading"
+  },
+  {
+    "ticker": "PENN",
+    "rows": 8182,
+    "first": "1994-05-26",
+    "last": "2026-11-27",
+    "status": "ok",
+    "error": "",
+    "group": "demoted_trading",
+    "note": "Penn, removed Sep 2022, still trading"
+  },
+  {
+    "ticker": "HOG",
+    "rows": 10177,
+    "first": "1986-07-08",
+    "last": "2026-11-27",
+    "status": "ok",
+    "error": "",
+    "group": "demoted_trading",
+    "note": "Harley-Davidson, removed Jun 2020, still trading"
+  },
+  {
+    "ticker": "JWN",
+    "rows": 0,
+    "first": "",
+    "last": "",
+    "status": "empty",
+    "error": "",
+    "group": "demoted_trading",
+    "note": "Nordstrom, removed Jun 2020, still trading"
+  },
+  {
+    "ticker": "COTY",
+    "rows": 3386,
+    "first": "2013-06-13",
+    "last": "2026-11-27",
+    "status": "ok",
+    "error": "",
+    "group": "demoted_trading",
+    "note": "Coty, removed Sep 2020, still trading"
+  },
+  {
+    "ticker": "HRB",
+    "rows": 13557,
+    "first": "1973-02-21",
+    "last": "2026-11-27",
+    "status": "ok",
+    "error": "",
+    "group": "demoted_trading",
+    "note": "H&R Block, removed Sep 2020, still trading"
+  },
+  {
+    "ticker": "VFC",
+    "rows": 11771,
+    "first": "1980-03-17",
+    "last": "2026-11-27",
+    "status": "ok",
+    "error": "",
+    "group": "demoted_trading",
+    "note": "VF Corp, removed Apr 2024, still trading"
+  },
+  {
+    "ticker": "WHR",
+    "rows": 13557,
+    "first": "1973-02-21",
+    "last": "2026-11-27",
+    "status": "ok",
+    "error": "",
+    "group": "demoted_trading",
+    "note": "Whirlpool, removed Mar 2024, still trading"
+  },
+  {
+    "ticker": "CHK",
+    "rows": 0,
+    "first": "",
+    "last": "",
+    "status": "empty",
+    "error": "",
+    "group": "demoted_trading",
+    "note": "Chesapeake, removed Mar 2018, bankrupt 2020, relisted"
+  },
+  {
+    "ticker": "SWN",
+    "rows": 0,
+    "first": "",
+    "last": "",
+    "status": "empty",
+    "error": "",
+    "group": "demoted_trading",
+    "note": "Southwestern, removed Apr 2017, acquired 2024"
+  },
+  {
+    "ticker": "XEC",
+    "rows": 0,
+    "first": "",
+    "last": "",
+    "status": "empty",
+    "error": "",
+    "group": "demoted_trading",
+    "note": "Cimarex, removed Mar 2020, acquired 2023"
+  },
+  {
+    "ticker": "PCG",
+    "rows": 13737,
+    "first": "1972-06-01",
+    "last": "2026-11-27",
+    "status": "ok",
+    "error": "",
+    "group": "demoted_trading",
+    "note": "PG&E, removed Jan 2019, bankruptcy, still trading"
+  },
+  {
+    "ticker": "EMN",
+    "rows": 8295,
+    "first": "1993-12-14",
+    "last": "2026-11-27",
+    "status": "ok",
+    "error": "",
+    "group": "demoted_trading",
+    "note": "Eastman, removed Nov 2025, still trading"
+  },
+  {
+    "ticker": "AAPL",
+    "rows": 11583,
+    "first": "1980-12-12",
+    "last": "2026-11-27",
+    "status": "ok",
+    "error": "",
+    "group": "control",
+    "note": "Live large cap"
+  },
+  {
+    "ticker": "MSFT",
+    "rows": 10257,
+    "first": "1986-03-13",
+    "last": "2026-11-27",
+    "status": "ok",
+    "error": "",
+    "group": "control",
+    "note": "Live large cap"
+  },
+  {
+    "ticker": "SPY",
+    "rows": 8516,
+    "first": "1993-01-29",
+    "last": "2026-11-27",
+    "status": "ok",
+    "error": "",
+    "group": "control",
+    "note": "Benchmark ETF"
+  },
+  {
+    "ticker": "DVA",
+    "rows": 7820,
+    "first": "1995-10-31",
+    "last": "2026-11-27",
+    "status": "ok",
+    "error": "",
+    "group": "control",
+    "note": "Live, replaced HOLX in v2 universe"
+  }
+]

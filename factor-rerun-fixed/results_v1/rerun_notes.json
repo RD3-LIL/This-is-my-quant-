@@ -1,0 +1,11 @@
+{
+  "extractor": "data-quality/factors_fixed.py extract_annual_facts_fixed",
+  "tiebreak": "data-quality/revenue_tag_map.json (per-ticker)",
+  "blob_precedence": [
+    "/home/hatch/workspace/quant-lab/data-quality/cache",
+    "/home/hatch/workspace/quant-lab/factor-backtester-v2/data/cache",
+    "/home/hatch/workspace/quant-lab/factor-backtester/data/cache"
+  ],
+  "end_pinned": "2026-10-31 (same 115 months as original)",
+  "scoring_universe_costs": "unchanged from original backtest.py"
+}

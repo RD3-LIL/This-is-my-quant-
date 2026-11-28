@@ -1,0 +1,671 @@
+{
+  "window_note": "full Apr 2017-Oct 2026 (115 months); in-sample 2017-2021; out-of-sample 2022-01-01 onward",
+  "strategies": {
+    "v1_32_five_factor": {
+      "old": {
+        "full": {
+          "months": 115,
+          "total_return": 5.8406,
+          "cagr": 0.2222,
+          "sharpe": 1.34,
+          "max_drawdown": -0.2546,
+          "volatility": 0.1608
+        },
+        "in_sample": {
+          "months": 57,
+          "total_return": 1.9849,
+          "cagr": 0.2589,
+          "sharpe": 1.51,
+          "max_drawdown": -0.1709,
+          "volatility": 0.1624
+        },
+        "out_of_sample": {
+          "months": 58,
+          "total_return": 1.2918,
+          "cagr": 0.1872,
+          "sharpe": 1.16,
+          "max_drawdown": -0.2174,
+          "volatility": 0.1602
+        },
+        "out_of_sample_benchmark": {
+          "months": 58,
+          "total_return": 0.6952,
+          "cagr": 0.1154,
+          "sharpe": 0.78,
+          "max_drawdown": -0.2025,
+          "volatility": 0.1562
+        },
+        "full_benchmark": {
+          "months": 115,
+          "total_return": 2.7156,
+          "cagr": 0.1468,
+          "sharpe": 0.96,
+          "max_drawdown": -0.2393,
+          "volatility": 0.156
+        }
+      },
+      "new": {
+        "full": {
+          "months": 115,
+          "total_return": 5.2877,
+          "cagr": 0.2115,
+          "sharpe": 1.28,
+          "max_drawdown": -0.2666,
+          "volatility": 0.1608
+        },
+        "in_sample": {
+          "months": 57,
+          "total_return": 1.948,
+          "cagr": 0.2556,
+          "sharpe": 1.5,
+          "max_drawdown": -0.1521,
+          "volatility": 0.1614
+        },
+        "out_of_sample": {
+          "months": 58,
+          "total_return": 1.1329,
+          "cagr": 0.1697,
+          "sharpe": 1.06,
+          "max_drawdown": -0.2155,
+          "volatility": 0.161
+        },
+        "out_of_sample_benchmark": {
+          "months": 58,
+          "total_return": 0.6952,
+          "cagr": 0.1154,
+          "sharpe": 0.78,
+          "max_drawdown": -0.2025,
+          "volatility": 0.1562
+        },
+        "full_benchmark": {
+          "months": 115,
+          "total_return": 2.7156,
+          "cagr": 0.1468,
+          "sharpe": 0.96,
+          "max_drawdown": -0.2393,
+          "volatility": 0.156
+        }
+      },
+      "holdings_jaccard_old_vs_new": 0.739,
+      "turnover_pct_per_year_old": 74.6,
+      "turnover_pct_per_year_new": 88.7,
+      "d_cagr_full": -0.0107,
+      "d_cagr_in_sample": -0.0033,
+      "d_cagr_out_of_sample": -0.0175
+    },
+    "v2_72_v1_five_factor": {
+      "old": {
+        "full": {
+          "months": 115,
+          "total_return": 4.5371,
+          "cagr": 0.1955,
+          "sharpe": 1.12,
+          "max_drawdown": -0.2002,
+          "volatility": 0.1731
+        },
+        "in_sample": {
+          "months": 57,
+          "total_return": 1.7967,
+          "cagr": 0.2417,
+          "sharpe": 1.35,
+          "max_drawdown": -0.1742,
+          "volatility": 0.1724
+        },
+        "out_of_sample": {
+          "months": 58,
+          "total_return": 0.9799,
+          "cagr": 0.1518,
+          "sharpe": 0.9,
+          "max_drawdown": -0.1728,
+          "volatility": 0.1745
+        },
+        "out_of_sample_benchmark": {
+          "months": 58,
+          "total_return": 0.6952,
+          "cagr": 0.1154,
+          "sharpe": 0.78,
+          "max_drawdown": -0.2025,
+          "volatility": 0.1562
+        },
+        "full_benchmark": {
+          "months": 115,
+          "total_return": 2.7156,
+          "cagr": 0.1468,
+          "sharpe": 0.96,
+          "max_drawdown": -0.2393,
+          "volatility": 0.156
+        }
+      },
+      "new": {
+        "full": {
+          "months": 115,
+          "total_return": 5.4975,
+          "cagr": 0.2156,
+          "sharpe": 1.15,
+          "max_drawdown": -0.2276,
+          "volatility": 0.1858
+        },
+        "in_sample": {
+          "months": 57,
+          "total_return": 2.4472,
+          "cagr": 0.2976,
+          "sharpe": 1.48,
+          "max_drawdown": -0.1855,
+          "volatility": 0.1896
+        },
+        "out_of_sample": {
+          "months": 58,
+          "total_return": 0.8849,
+          "cagr": 0.1401,
+          "sharpe": 0.81,
+          "max_drawdown": -0.1904,
+          "volatility": 0.1817
+        },
+        "out_of_sample_benchmark": {
+          "months": 58,
+          "total_return": 0.6952,
+          "cagr": 0.1154,
+          "sharpe": 0.78,
+          "max_drawdown": -0.2025,
+          "volatility": 0.1562
+        },
+        "full_benchmark": {
+          "months": 115,
+          "total_return": 2.7156,
+          "cagr": 0.1468,
+          "sharpe": 0.96,
+          "max_drawdown": -0.2393,
+          "volatility": 0.156
+        }
+      },
+      "holdings_jaccard_old_vs_new": 0.465,
+      "turnover_pct_per_year_old": 144.0,
+      "turnover_pct_per_year_new": 146.1,
+      "d_cagr_full": 0.0201,
+      "d_cagr_in_sample": 0.0559,
+      "d_cagr_out_of_sample": -0.0117
+    },
+    "v2_72_sector_neutral": {
+      "old": {
+        "full": {
+          "months": 115,
+          "total_return": 4.6614,
+          "cagr": 0.1983,
+          "sharpe": 1.16,
+          "max_drawdown": -0.2171,
+          "volatility": 0.1699
+        },
+        "in_sample": {
+          "months": 57,
+          "total_return": 2.152,
+          "cagr": 0.2734,
+          "sharpe": 1.53,
+          "max_drawdown": -0.1601,
+          "volatility": 0.1685
+        },
+        "out_of_sample": {
+          "months": 58,
+          "total_return": 0.7962,
+          "cagr": 0.1288,
+          "sharpe": 0.8,
+          "max_drawdown": -0.1859,
+          "volatility": 0.1709
+        },
+        "out_of_sample_benchmark": {
+          "months": 58,
+          "total_return": 0.6952,
+          "cagr": 0.1154,
+          "sharpe": 0.78,
+          "max_drawdown": -0.2025,
+          "volatility": 0.1562
+        },
+        "full_benchmark": {
+          "months": 115,
+          "total_return": 2.7156,
+          "cagr": 0.1468,
+          "sharpe": 0.96,
+          "max_drawdown": -0.2393,
+          "volatility": 0.156
+        }
+      },
+      "new": {
+        "full": {
+          "months": 115,
+          "total_return": 7.0821,
+          "cagr": 0.2436,
+          "sharpe": 1.3,
+          "max_drawdown": -0.1712,
+          "volatility": 0.1818
+        },
+        "in_sample": {
+          "months": 57,
+          "total_return": 2.8113,
+          "cagr": 0.3254,
+          "sharpe": 1.62,
+          "max_drawdown": -0.1712,
+          "volatility": 0.1869
+        },
+        "out_of_sample": {
+          "months": 58,
+          "total_return": 1.1206,
+          "cagr": 0.1683,
+          "sharpe": 0.97,
+          "max_drawdown": -0.1596,
+          "volatility": 0.1763
+        },
+        "out_of_sample_benchmark": {
+          "months": 58,
+          "total_return": 0.6952,
+          "cagr": 0.1154,
+          "sharpe": 0.78,
+          "max_drawdown": -0.2025,
+          "volatility": 0.1562
+        },
+        "full_benchmark": {
+          "months": 115,
+          "total_return": 2.7156,
+          "cagr": 0.1468,
+          "sharpe": 0.96,
+          "max_drawdown": -0.2393,
+          "volatility": 0.156
+        }
+      },
+      "holdings_jaccard_old_vs_new": 0.474,
+      "turnover_pct_per_year_old": 150.3,
+      "turnover_pct_per_year_new": 143.5,
+      "d_cagr_full": 0.0453,
+      "d_cagr_in_sample": 0.052,
+      "d_cagr_out_of_sample": 0.0395
+    },
+    "v2_72_six_factor": {
+      "old": {
+        "full": {
+          "months": 115,
+          "total_return": 4.7994,
+          "cagr": 0.2013,
+          "sharpe": 1.15,
+          "max_drawdown": -0.2143,
+          "volatility": 0.1743
+        },
+        "in_sample": {
+          "months": 57,
+          "total_return": 1.9624,
+          "cagr": 0.2569,
+          "sharpe": 1.43,
+          "max_drawdown": -0.201,
+          "volatility": 0.1714
+        },
+        "out_of_sample": {
+          "months": 58,
+          "total_return": 0.9577,
+          "cagr": 0.1491,
+          "sharpe": 0.87,
+          "max_drawdown": -0.1812,
+          "volatility": 0.1777
+        },
+        "out_of_sample_benchmark": {
+          "months": 58,
+          "total_return": 0.6952,
+          "cagr": 0.1154,
+          "sharpe": 0.78,
+          "max_drawdown": -0.2025,
+          "volatility": 0.1562
+        },
+        "full_benchmark": {
+          "months": 115,
+          "total_return": 2.7156,
+          "cagr": 0.1468,
+          "sharpe": 0.96,
+          "max_drawdown": -0.2393,
+          "volatility": 0.156
+        }
+      },
+      "new": {
+        "full": {
+          "months": 115,
+          "total_return": 5.0809,
+          "cagr": 0.2073,
+          "sharpe": 1.16,
+          "max_drawdown": -0.2074,
+          "volatility": 0.1779
+        },
+        "in_sample": {
+          "months": 57,
+          "total_return": 2.3314,
+          "cagr": 0.2883,
+          "sharpe": 1.55,
+          "max_drawdown": -0.1792,
+          "volatility": 0.1755
+        },
+        "out_of_sample": {
+          "months": 58,
+          "total_return": 0.8253,
+          "cagr": 0.1326,
+          "sharpe": 0.78,
+          "max_drawdown": -0.1783,
+          "volatility": 0.1798
+        },
+        "out_of_sample_benchmark": {
+          "months": 58,
+          "total_return": 0.6952,
+          "cagr": 0.1154,
+          "sharpe": 0.78,
+          "max_drawdown": -0.2025,
+          "volatility": 0.1562
+        },
+        "full_benchmark": {
+          "months": 115,
+          "total_return": 2.7156,
+          "cagr": 0.1468,
+          "sharpe": 0.96,
+          "max_drawdown": -0.2393,
+          "volatility": 0.156
+        }
+      },
+      "holdings_jaccard_old_vs_new": 0.508,
+      "turnover_pct_per_year_old": 193.0,
+      "turnover_pct_per_year_new": 203.5,
+      "d_cagr_full": 0.006,
+      "d_cagr_in_sample": 0.0314,
+      "d_cagr_out_of_sample": -0.0165
+    }
+  },
+  "significance_excess_vs_spy_full": {
+    "v1_five_factor_excess": {
+      "old": {
+        "label": "v1_five_factor excess vs SPY (monthly)",
+        "n": 115,
+        "mean": 0.00374,
+        "mean_annualised": 0.0449,
+        "nw_se": 0.00174,
+        "t_stat": 2.15,
+        "p_value": 0.0339,
+        "p_bh_adjusted": 0.0407,
+        "p_bonferroni_adjusted": 0.2034
+      },
+      "new": {
+        "label": "v1_five_factor excess vs SPY (monthly)",
+        "n": 115,
+        "mean": 0.00533,
+        "mean_annualised": 0.064,
+        "nw_se": 0.00232,
+        "t_stat": 2.29,
+        "p_value": 0.0236,
+        "p_bh_adjusted": 0.0283,
+        "p_bonferroni_adjusted": 0.1416
+      }
+    },
+    "v1_five_factor_raw": {
+      "old": {
+        "label": "v1_five_factor raw return",
+        "n": 115,
+        "mean": 0.01623,
+        "mean_annualised": 0.1947,
+        "nw_se": 0.00332,
+        "t_stat": 4.88,
+        "p_value": 0.0,
+        "p_bh_adjusted": 0.0,
+        "p_bonferroni_adjusted": 0.0
+      },
+      "new": {
+        "label": "v1_five_factor raw return",
+        "n": 115,
+        "mean": 0.01782,
+        "mean_annualised": 0.2138,
+        "nw_se": 0.00389,
+        "t_stat": 4.59,
+        "p_value": 0.0,
+        "p_bh_adjusted": 0.0,
+        "p_bonferroni_adjusted": 0.0
+      }
+    },
+    "v2_sector_neutral_excess": {
+      "old": {
+        "label": "v2_sector_neutral excess vs SPY (monthly)",
+        "n": 115,
+        "mean": 0.00389,
+        "mean_annualised": 0.0467,
+        "nw_se": 0.00206,
+        "t_stat": 1.89,
+        "p_value": 0.0613,
+        "p_bh_adjusted": 0.0613,
+        "p_bonferroni_adjusted": 0.3678
+      },
+      "new": {
+        "label": "v2_sector_neutral excess vs SPY (monthly)",
+        "n": 115,
+        "mean": 0.0072,
+        "mean_annualised": 0.0864,
+        "nw_se": 0.00241,
+        "t_stat": 2.98,
+        "p_value": 0.0035,
+        "p_bh_adjusted": 0.0053,
+        "p_bonferroni_adjusted": 0.021
+      }
+    },
+    "v2_sector_neutral_raw": {
+      "old": {
+        "label": "v2_sector_neutral raw return",
+        "n": 115,
+        "mean": 0.01637,
+        "mean_annualised": 0.1965,
+        "nw_se": 0.00353,
+        "t_stat": 4.64,
+        "p_value": 0.0,
+        "p_bh_adjusted": 0.0,
+        "p_bonferroni_adjusted": 0.0
+      },
+      "new": {
+        "label": "v2_sector_neutral raw return",
+        "n": 115,
+        "mean": 0.01968,
+        "mean_annualised": 0.2362,
+        "nw_se": 0.00346,
+        "t_stat": 5.7,
+        "p_value": 0.0,
+        "p_bh_adjusted": 0.0,
+        "p_bonferroni_adjusted": 0.0
+      }
+    },
+    "v2_six_factor_excess": {
+      "old": {
+        "label": "v2_six_factor excess vs SPY (monthly)",
+        "n": 115,
+        "mean": 0.00417,
+        "mean_annualised": 0.05,
+        "nw_se": 0.00173,
+        "t_stat": 2.4,
+        "p_value": 0.0178,
+        "p_bh_adjusted": 0.0267,
+        "p_bonferroni_adjusted": 0.1068
+      },
+      "new": {
+        "label": "v2_six_factor excess vs SPY (monthly)",
+        "n": 115,
+        "mean": 0.00464,
+        "mean_annualised": 0.0557,
+        "nw_se": 0.00216,
+        "t_stat": 2.15,
+        "p_value": 0.0339,
+        "p_bh_adjusted": 0.0339,
+        "p_bonferroni_adjusted": 0.2034
+      }
+    },
+    "v2_six_factor_raw": {
+      "old": {
+        "label": "v2_six_factor raw return",
+        "n": 115,
+        "mean": 0.01665,
+        "mean_annualised": 0.1998,
+        "nw_se": 0.00368,
+        "t_stat": 4.53,
+        "p_value": 0.0,
+        "p_bh_adjusted": 0.0,
+        "p_bonferroni_adjusted": 0.0
+      },
+      "new": {
+        "label": "v2_six_factor raw return",
+        "n": 115,
+        "mean": 0.01713,
+        "mean_annualised": 0.2055,
+        "nw_se": 0.00375,
+        "t_stat": 4.56,
+        "p_value": 0.0,
+        "p_bh_adjusted": 0.0,
+        "p_bonferroni_adjusted": 0.0
+      }
+    }
+  },
+  "spanning_ff5": {
+    "old": {
+      "v1_five_factor": {
+        "source": "french-5-factor",
+        "n": 114,
+        "alpha_monthly": 0.0032,
+        "alpha_annualised": 0.0384,
+        "alpha_nw_se": 0.00164,
+        "alpha_t_stat": 1.95,
+        "alpha_p_value": 0.0541,
+        "r_squared": 0.878,
+        "betas": {
+          "alpha": 0.003,
+          "Mkt-RF": 0.949,
+          "SMB": 0.128,
+          "HML": 0.057,
+          "RMW": 0.417,
+          "CMA": -0.013
+        }
+      },
+      "v2_sector_neutral": {
+        "source": "french-5-factor",
+        "n": 114,
+        "alpha_monthly": 0.00364,
+        "alpha_annualised": 0.0437,
+        "alpha_nw_se": 0.00189,
+        "alpha_t_stat": 1.92,
+        "alpha_p_value": 0.0574,
+        "r_squared": 0.855,
+        "betas": {
+          "alpha": 0.004,
+          "Mkt-RF": 0.923,
+          "SMB": 0.155,
+          "HML": 0.009,
+          "RMW": 0.405,
+          "CMA": 0.084
+        }
+      },
+      "v2_six_factor": {
+        "source": "french-5-factor",
+        "n": 114,
+        "alpha_monthly": 0.0037,
+        "alpha_annualised": 0.0444,
+        "alpha_nw_se": 0.00162,
+        "alpha_t_stat": 2.28,
+        "alpha_p_value": 0.0249,
+        "r_squared": 0.881,
+        "betas": {
+          "alpha": 0.004,
+          "Mkt-RF": 0.972,
+          "SMB": 0.11,
+          "HML": 0.081,
+          "RMW": 0.335,
+          "CMA": -0.035
+        }
+      }
+    },
+    "new": {
+      "v1_five_factor": {
+        "source": "french-5-factor",
+        "n": 114,
+        "alpha_monthly": 0.00433,
+        "alpha_annualised": 0.0519,
+        "alpha_nw_se": 0.00166,
+        "alpha_t_stat": 2.6,
+        "alpha_p_value": 0.0106,
+        "r_squared": 0.87,
+        "betas": {
+          "alpha": 0.004,
+          "Mkt-RF": 0.994,
+          "SMB": 0.237,
+          "HML": -0.053,
+          "RMW": 0.583,
+          "CMA": 0.06
+        }
+      },
+      "v2_sector_neutral": {
+        "source": "french-5-factor",
+        "n": 114,
+        "alpha_monthly": 0.00636,
+        "alpha_annualised": 0.0763,
+        "alpha_nw_se": 0.00187,
+        "alpha_t_stat": 3.4,
+        "alpha_p_value": 0.001,
+        "r_squared": 0.851,
+        "betas": {
+          "alpha": 0.006,
+          "Mkt-RF": 0.977,
+          "SMB": 0.181,
+          "HML": 0.062,
+          "RMW": 0.426,
+          "CMA": 0.111
+        }
+      },
+      "v2_six_factor": {
+        "source": "french-5-factor",
+        "n": 114,
+        "alpha_monthly": 0.00377,
+        "alpha_annualised": 0.0452,
+        "alpha_nw_se": 0.00162,
+        "alpha_t_stat": 2.33,
+        "alpha_p_value": 0.0215,
+        "r_squared": 0.869,
+        "betas": {
+          "alpha": 0.004,
+          "Mkt-RF": 0.973,
+          "SMB": 0.147,
+          "HML": -0.028,
+          "RMW": 0.51,
+          "CMA": 0.071
+        }
+      }
+    }
+  },
+  "bootstrap_headline_sector_neutral": {
+    "old": {
+      "ci_95_annualised": [
+        -0.0053,
+        0.0997
+      ],
+      "p_boot_mean_le_0": 0.041,
+      "n_boot": 2000
+    },
+    "new": {
+      "ci_95_annualised": [
+        0.0276,
+        0.1478
+      ],
+      "p_boot_mean_le_0": 0.002,
+      "n_boot": 2000
+    }
+  },
+  "walk_forward_sector_neutral_excess": {
+    "old": {
+      "2020": 0.1126,
+      "2021": 0.0951,
+      "2022": 0.059,
+      "2023": 0.0118,
+      "2024": -0.0906,
+      "2025": -0.0809,
+      "2026": 0.1825
+    },
+    "new": {
+      "2020": 0.1746,
+      "2021": 0.0995,
+      "2022": 0.1854,
+      "2023": 0.0287,
+      "2024": -0.1079,
+      "2025": -0.0683,
+      "2026": 0.2176
+    }
+  }
+}

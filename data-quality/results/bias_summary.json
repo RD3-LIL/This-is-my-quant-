@@ -1,0 +1,520 @@
+{
+  "counts": {
+    "n_rows_total": 191,
+    "n_true_exits": 180,
+    "n_corporate_action_only": 11,
+    "by_year": {
+      "2017": 20,
+      "2018": 23,
+      "2019": 24,
+      "2020": 17,
+      "2021": 19,
+      "2022": 19,
+      "2023": 15,
+      "2024": 16,
+      "2025": 19,
+      "2026": 19
+    },
+    "by_year_true_exits": {
+      "2017": 17,
+      "2018": 21,
+      "2019": 21,
+      "2020": 15,
+      "2021": 18,
+      "2022": 19,
+      "2023": 15,
+      "2024": 16,
+      "2025": 19,
+      "2026": 19
+    },
+    "by_reason": {
+      "acquired": 74,
+      "demoted": 102,
+      "failed": 4,
+      "corporate_action": 11
+    },
+    "by_reason_true_exits": {
+      "acquired": 74,
+      "demoted": 102,
+      "failed": 4
+    },
+    "true_exit_shares": {
+      "acquired": 0.4111,
+      "demoted": 0.5667,
+      "failed": 0.0222
+    },
+    "by_sector_true_exits": {
+      "Consumer Staples": 12,
+      "Communication Services": 18,
+      "Materials": 8,
+      "Industrials": 20,
+      "Real Estate": 6,
+      "Consumer Discretionary": 34,
+      "Information Technology": 19,
+      "Energy": 19,
+      "Health Care": 23,
+      "Financials": 19,
+      "Utilities": 2
+    }
+  },
+  "price_probe_summary": {
+    "control": {
+      "n": 4,
+      "ok": 4,
+      "empty": 0,
+      "error": 0,
+      "ok_tickers": [
+        "AAPL",
+        "MSFT",
+        "SPY",
+        "DVA"
+      ],
+      "empty_tickers": []
+    },
+    "dead_acquired": {
+      "n": 22,
+      "ok": 2,
+      "empty": 18,
+      "error": 2,
+      "ok_tickers": [
+        "INFO",
+        "SPLS"
+      ],
+      "empty_tickers": [
+        "JNPR",
+        "ANSS",
+        "MON",
+        "TWX",
+        "CELG",
+        "AGN",
+        "ABMD",
+        "XLNX",
+        "CERN",
+        "AET",
+        "ESRX",
+        "RHT",
+        "CA",
+        "ANDV",
+        "DPS",
+        "WFM",
+        "LVLT",
+        "HOLX"
+      ]
+    },
+    "demoted_trading": {
+      "n": 17,
+      "ok": 12,
+      "empty": 5,
+      "error": 0,
+      "ok_tickers": [
+        "M",
+        "KSS",
+        "LUMN",
+        "PVH",
+        "PENN",
+        "HOG",
+        "COTY",
+        "HRB",
+        "VFC",
+        "WHR",
+        "PCG",
+        "EMN"
+      ],
+      "empty_tickers": [
+        "GPS",
+        "JWN",
+        "CHK",
+        "SWN",
+        "XEC"
+      ]
+    },
+    "failed": {
+      "n": 3,
+      "ok": 1,
+      "empty": 2,
+      "error": 0,
+      "ok_tickers": [
+        "SBNY"
+      ],
+      "empty_tickers": [
+        "SIVB",
+        "FRC"
+      ]
+    }
+  },
+  "edgar_lookup": {
+    "n_tickers_in_sec_current_list": 93,
+    "n_tickers_not_in_sec_current_list": 98,
+    "share_not_resolvable": 0.5131,
+    "still_listed_examples": [
+      "CTVA",
+      "TAP",
+      "TTD",
+      "BLDR",
+      "CAG",
+      "POOL",
+      "CPB",
+      "EPAM",
+      "MTCH",
+      "MOH"
+    ],
+    "not_listed_examples": [
+      "KVUE",
+      "WBD",
+      "AVB",
+      "EA",
+      "CTRA",
+      "HOLX",
+      "DAY",
+      "K",
+      "IPG",
+      "WBA",
+      "HES",
+      "JNPR",
+      "DFS",
+      "QRVO",
+      "CTLT",
+      "MRO",
+      "CMA",
+      "PXD",
+      "SEE",
+      "ATVI"
+    ],
+    "note": "SEC company_tickers.json is a CURRENT ticker list. A ticker absent from it cannot be resolved to a CIK by the project's ticker_to_cik(), so fetch_companyfacts() returns None for it even though its filings exist."
+  },
+  "demoted_return_test": {
+    "tickers_used": [
+      "COTY",
+      "EMN",
+      "GAP",
+      "HOG",
+      "HRB",
+      "KSS",
+      "LUMN",
+      "M",
+      "PENN",
+      "PVH",
+      "VFC",
+      "WHR"
+    ],
+    "n_demoted_with_prices": 12,
+    "n_survivor_names_with_prices": 72,
+    "window": "2017-04-30 to 2026-10-31",
+    "demoted_basket_total_return": -0.0588,
+    "survivor_72_basket_total_return": 4.9199,
+    "spy_total_return": 2.6791,
+    "demoted_minus_spy": -2.7379,
+    "demoted_minus_survivor_basket": -4.9786,
+    "per_name_12m_before_and_after_removal": [
+      {
+        "ticker": "M",
+        "removal_date": "2020-04-06",
+        "return_12m_before_removal": -0.7237,
+        "spy_12m_before_removal": 0.0081,
+        "excess_12m_before": -0.7319,
+        "return_12m_after_removal": 1.8294,
+        "spy_12m_same_window": 0.4596,
+        "excess_12m": 1.3697
+      },
+      {
+        "ticker": "HOG",
+        "removal_date": "2020-06-22",
+        "return_12m_before_removal": -0.3136,
+        "spy_12m_before_removal": 0.0734,
+        "excess_12m_before": -0.387,
+        "return_12m_after_removal": 0.9442,
+        "spy_12m_same_window": 0.4089,
+        "excess_12m": 0.5354
+      },
+      {
+        "ticker": "COTY",
+        "removal_date": "2020-09-21",
+        "return_12m_before_removal": -0.7376,
+        "spy_12m_before_removal": 0.1503,
+        "excess_12m_before": -0.8879,
+        "return_12m_after_removal": 1.9111,
+        "spy_12m_same_window": 0.2995,
+        "excess_12m": 1.6116
+      },
+      {
+        "ticker": "HRB",
+        "removal_date": "2020-09-21",
+        "return_12m_before_removal": -0.267,
+        "spy_12m_before_removal": 0.1503,
+        "excess_12m_before": -0.4173,
+        "return_12m_after_removal": 0.6105,
+        "spy_12m_same_window": 0.2995,
+        "excess_12m": 0.3111
+      },
+      {
+        "ticker": "KSS",
+        "removal_date": "2020-09-21",
+        "return_12m_before_removal": -0.6076,
+        "spy_12m_before_removal": 0.1503,
+        "excess_12m_before": -0.7579,
+        "return_12m_after_removal": 1.5747,
+        "spy_12m_same_window": 0.2995,
+        "excess_12m": 1.2753
+      },
+      {
+        "ticker": "GPS",
+        "removal_date": "2022-02-03",
+        "return_12m_before_removal": -0.4031,
+        "spy_12m_before_removal": 0.1632,
+        "excess_12m_before": -0.5664,
+        "return_12m_after_removal": -0.0511,
+        "spy_12m_same_window": -0.0777,
+        "excess_12m": 0.0266
+      },
+      {
+        "ticker": "PENN",
+        "removal_date": "2022-09-19",
+        "return_12m_before_removal": -0.6203,
+        "spy_12m_before_removal": -0.1551,
+        "excess_12m_before": -0.4653,
+        "return_12m_after_removal": -0.1658,
+        "spy_12m_same_window": 0.2157,
+        "excess_12m": -0.3814
+      },
+      {
+        "ticker": "PVH",
+        "removal_date": "2022-09-19",
+        "return_12m_before_removal": -0.5633,
+        "spy_12m_before_removal": -0.1551,
+        "excess_12m_before": -0.4082,
+        "return_12m_after_removal": 0.7113,
+        "spy_12m_same_window": 0.2157,
+        "excess_12m": 0.4956
+      },
+      {
+        "ticker": "LUMN",
+        "removal_date": "2023-03-20",
+        "return_12m_before_removal": -0.7543,
+        "spy_12m_before_removal": -0.0782,
+        "excess_12m_before": -0.6761,
+        "return_12m_after_removal": -0.4113,
+        "spy_12m_same_window": 0.2962,
+        "excess_12m": -0.7075
+      },
+      {
+        "ticker": "WHR",
+        "removal_date": "2024-03-18",
+        "return_12m_before_removal": -0.0396,
+        "spy_12m_before_removal": 0.2962,
+        "excess_12m_before": -0.3358,
+        "return_12m_after_removal": -0.1932,
+        "spy_12m_same_window": 0.083,
+        "excess_12m": -0.2762
+      },
+      {
+        "ticker": "VFC",
+        "removal_date": "2024-04-03",
+        "return_12m_before_removal": -0.4474,
+        "spy_12m_before_removal": 0.2244,
+        "excess_12m_before": -0.6718,
+        "return_12m_after_removal": -0.0266,
+        "spy_12m_same_window": 0.1188,
+        "excess_12m": -0.1453
+      },
+      {
+        "ticker": "EMN",
+        "removal_date": "2025-11-04",
+        "return_12m_before_removal": -0.3826,
+        "spy_12m_before_removal": 0.148,
+        "excess_12m_before": -0.5305,
+        "return_12m_after_removal": 0.0581,
+        "spy_12m_same_window": 0.0772,
+        "excess_12m": -0.0191
+      }
+    ],
+    "mean_excess_12m_before_removal": -0.5697,
+    "median_excess_12m_before_removal": -0.5305,
+    "n_12m_before_windows": 12,
+    "mean_excess_12m_after_removal": 0.3413,
+    "median_excess_12m_after_removal": 0.3111,
+    "n_12m_windows": 12,
+    "method": "Equal-weight buy-and-hold, month-end prices, adjusted closes (total return). Demoted basket is the 11 demoted names yfinance returns plus GAP (Gap renamed GPS to GAP Aug 2024), 12 tickers. Survivor basket is the 72 v2 names from cached prices."
+  },
+  "bias_bound": {
+    "inputs": {
+      "true_exits_in_delisted_csv": 180,
+      "exits_per_year_full_index": 18.95,
+      "exits_per_year_in_72_name_universe": 2.73,
+      "removed_leg_12m_excess_mean": -0.1801,
+      "removed_leg_12m_excess_median": -0.2845,
+      "removed_leg_n": 20,
+      "demoted_plus_failed_share_of_true_exits": 0.5889,
+      "acquired_share_of_true_exits": 0.4111,
+      "universe_size": 72,
+      "factor_pick_rate_top20_of_72": 0.2778,
+      "v2_sector_neutral_excess_cagr_pct_per_year": 4.67
+    },
+    "scenarios": [
+      {
+        "removed_leg_12m_excess": -0.1,
+        "years_held_before_exit": 1,
+        "pick_rate_multiplier": 1.0,
+        "expected_demoted_failed_names_in_top20": 0.45,
+        "implied_annual_excess_drag_pp": 0.22
+      },
+      {
+        "removed_leg_12m_excess": -0.1,
+        "years_held_before_exit": 1,
+        "pick_rate_multiplier": 2.0,
+        "expected_demoted_failed_names_in_top20": 0.89,
+        "implied_annual_excess_drag_pp": 0.45
+      },
+      {
+        "removed_leg_12m_excess": -0.1,
+        "years_held_before_exit": 2,
+        "pick_rate_multiplier": 1.0,
+        "expected_demoted_failed_names_in_top20": 0.89,
+        "implied_annual_excess_drag_pp": 0.45
+      },
+      {
+        "removed_leg_12m_excess": -0.1,
+        "years_held_before_exit": 2,
+        "pick_rate_multiplier": 2.0,
+        "expected_demoted_failed_names_in_top20": 1.79,
+        "implied_annual_excess_drag_pp": 0.89
+      },
+      {
+        "removed_leg_12m_excess": -0.1,
+        "years_held_before_exit": 3,
+        "pick_rate_multiplier": 1.0,
+        "expected_demoted_failed_names_in_top20": 1.34,
+        "implied_annual_excess_drag_pp": 0.67
+      },
+      {
+        "removed_leg_12m_excess": -0.1,
+        "years_held_before_exit": 3,
+        "pick_rate_multiplier": 2.0,
+        "expected_demoted_failed_names_in_top20": 2.68,
+        "implied_annual_excess_drag_pp": 1.34
+      },
+      {
+        "removed_leg_12m_excess": -0.1801,
+        "years_held_before_exit": 1,
+        "pick_rate_multiplier": 1.0,
+        "expected_demoted_failed_names_in_top20": 0.45,
+        "implied_annual_excess_drag_pp": 0.4
+      },
+      {
+        "removed_leg_12m_excess": -0.1801,
+        "years_held_before_exit": 1,
+        "pick_rate_multiplier": 2.0,
+        "expected_demoted_failed_names_in_top20": 0.89,
+        "implied_annual_excess_drag_pp": 0.8
+      },
+      {
+        "removed_leg_12m_excess": -0.1801,
+        "years_held_before_exit": 2,
+        "pick_rate_multiplier": 1.0,
+        "expected_demoted_failed_names_in_top20": 0.89,
+        "implied_annual_excess_drag_pp": 0.8
+      },
+      {
+        "removed_leg_12m_excess": -0.1801,
+        "years_held_before_exit": 2,
+        "pick_rate_multiplier": 2.0,
+        "expected_demoted_failed_names_in_top20": 1.79,
+        "implied_annual_excess_drag_pp": 1.61
+      },
+      {
+        "removed_leg_12m_excess": -0.1801,
+        "years_held_before_exit": 3,
+        "pick_rate_multiplier": 1.0,
+        "expected_demoted_failed_names_in_top20": 1.34,
+        "implied_annual_excess_drag_pp": 1.21
+      },
+      {
+        "removed_leg_12m_excess": -0.1801,
+        "years_held_before_exit": 3,
+        "pick_rate_multiplier": 2.0,
+        "expected_demoted_failed_names_in_top20": 2.68,
+        "implied_annual_excess_drag_pp": 2.41
+      },
+      {
+        "removed_leg_12m_excess": -0.2845,
+        "years_held_before_exit": 1,
+        "pick_rate_multiplier": 1.0,
+        "expected_demoted_failed_names_in_top20": 0.45,
+        "implied_annual_excess_drag_pp": 0.63
+      },
+      {
+        "removed_leg_12m_excess": -0.2845,
+        "years_held_before_exit": 1,
+        "pick_rate_multiplier": 2.0,
+        "expected_demoted_failed_names_in_top20": 0.89,
+        "implied_annual_excess_drag_pp": 1.27
+      },
+      {
+        "removed_leg_12m_excess": -0.2845,
+        "years_held_before_exit": 2,
+        "pick_rate_multiplier": 1.0,
+        "expected_demoted_failed_names_in_top20": 0.89,
+        "implied_annual_excess_drag_pp": 1.27
+      },
+      {
+        "removed_leg_12m_excess": -0.2845,
+        "years_held_before_exit": 2,
+        "pick_rate_multiplier": 2.0,
+        "expected_demoted_failed_names_in_top20": 1.79,
+        "implied_annual_excess_drag_pp": 2.54
+      },
+      {
+        "removed_leg_12m_excess": -0.2845,
+        "years_held_before_exit": 3,
+        "pick_rate_multiplier": 1.0,
+        "expected_demoted_failed_names_in_top20": 1.34,
+        "implied_annual_excess_drag_pp": 1.9
+      },
+      {
+        "removed_leg_12m_excess": -0.2845,
+        "years_held_before_exit": 3,
+        "pick_rate_multiplier": 2.0,
+        "expected_demoted_failed_names_in_top20": 2.68,
+        "implied_annual_excess_drag_pp": 3.81
+      }
+    ],
+    "direct_bound_measured_pre_removal": [
+      {
+        "removed_leg_12m_excess_before_removal": -0.5697,
+        "pick_rate_multiplier": 1.0,
+        "expected_demoted_failed_names_in_top20": 0.45,
+        "implied_annual_excess_drag_pp": 1.27
+      },
+      {
+        "removed_leg_12m_excess_before_removal": -0.5697,
+        "pick_rate_multiplier": 2.0,
+        "expected_demoted_failed_names_in_top20": 0.89,
+        "implied_annual_excess_drag_pp": 2.54
+      },
+      {
+        "removed_leg_12m_excess_before_removal": -0.5305,
+        "pick_rate_multiplier": 1.0,
+        "expected_demoted_failed_names_in_top20": 0.45,
+        "implied_annual_excess_drag_pp": 1.18
+      },
+      {
+        "removed_leg_12m_excess_before_removal": -0.5305,
+        "pick_rate_multiplier": 2.0,
+        "expected_demoted_failed_names_in_top20": 0.89,
+        "implied_annual_excess_drag_pp": 2.37
+      }
+    ],
+    "central_case": {
+      "removed_leg_12m_excess": -0.1801,
+      "years_held_before_exit": 1,
+      "pick_rate_multiplier": 1.0,
+      "expected_demoted_failed_names_in_top20": 0.45,
+      "implied_annual_excess_drag_pp": 0.4
+    },
+    "reading": "Conservative bound (borrowed xfinlink post-removal figure, -18%): central case about 0.4 percentage points per year of excess-return overstatement, plausible band about 0.4 to 1.3. Direct bound (our own measured pre-removal excess, -57% mean, -53% median, n=12, all negative): about 1.3 points per year at a random pick rate, 2.6 at twice the random rate. Against a reported excess of 4.67 points per year, the conservative bound leaves roughly 3.4 to 4.3 points per year and the direct bound leaves roughly 2.1 to 3.4. Conclusion: survivorship bias is real and material, on the order of a quarter to a half of the reported excess, but even the direct bound does not explain away the factor's excess return. This is a bound, not a correction: it assumes the factor picks dying names at random, and it ignores the offsetting effect that excluding acquired names (41% of exits) removes takeover premiums from the backtest."
+  },
+  "sources": {
+    "delisted_list": "Wikipedia, Historical components of the S&P 500, page crawled 2026-11-23",
+    "turnover_and_removed_leg": "xfinlink, S&P 500 Deletions: What Happens to Removed Stocks?, 2026-08-06 (96 one-for-one swaps 2015-2024, 92 usable, 20 clean still-trading pairs)",
+    "prices": "yfinance, run 2026-11-28 (price_probe.py); SPY and survivor basket from factor-backtester-v2/data/cache/prices.csv"
+  }
+}

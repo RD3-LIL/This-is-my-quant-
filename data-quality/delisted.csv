@@ -1,0 +1,192 @@
+removal_date,ticker,company,sector,reason_category,reason_detail,is_true_exit,price_status
+2026-10-30,KVUE,Kenvue,Consumer Staples,acquired,Kimberly-Clark acquired Kenvue,yes,not_tested
+2026-10-06,WBD,Warner Bros. Discovery,Communication Services,acquired,Paramount Skydance acquired Warner Bros. Discovery,yes,not_tested
+2026-10-06,CTVA,Corteva,Materials,demoted,Market capitalization changes,yes,not_tested
+2026-09-21,TAP,Molson Coors,Consumer Staples,demoted,Market capitalization changes,yes,not_tested
+2026-09-21,TTD,The Trade Desk,Communication Services,demoted,Market capitalization changes,yes,not_tested
+2026-09-21,BLDR,Builders FirstSource,Industrials,demoted,Market capitalization changes,yes,not_tested
+2026-08-18,AVB,AvalonBay Communities,Real Estate,acquired,Equity Residential acquired AvalonBay Communities,yes,not_tested
+2026-08-05,EA,Electronic Arts,Communication Services,acquired,PIF / Silver Lake / Affinity Partners acquired Electronic Arts,yes,not_tested
+2026-06-30,CAG,Conagra Brands,Consumer Staples,demoted,Market capitalization changes,yes,not_tested
+2026-06-22,POOL,Pool Corporation,Consumer Discretionary,demoted,Market capitalization changes,yes,not_tested
+2026-06-22,CPB,Campbell's,Consumer Staples,demoted,Market capitalization changes,yes,not_tested
+2026-06-02,EPAM,EPAM Systems,Information Technology,demoted,Market capitalization changes,yes,not_tested
+2026-05-07,CTRA,Coterra Energy,Energy,acquired,Devon Energy acquired Coterra Energy,yes,not_tested
+2026-04-09,HOLX,Hologic,Health Care,acquired,Blackstone and TPG acquired Hologic,yes,empty
+2026-03-23,MTCH,Match Group,Communication Services,demoted,Market capitalization changes,yes,not_tested
+2026-03-23,MOH,Molina Healthcare,Health Care,demoted,Market capitalization changes,yes,not_tested
+2026-03-23,LW,Lamb Weston,Consumer Staples,demoted,Market capitalization changes,yes,not_tested
+2026-03-23,PAYC,Paycom,Information Technology,demoted,Market capitalization changes,yes,not_tested
+2026-02-09,DAY,Dayforce,Information Technology,acquired,Thoma Bravo acquired Dayforce,yes,not_tested
+2025-12-22,LKQ,LKQ Corporation,Consumer Discretionary,demoted,Market capitalization changes,yes,not_tested
+2025-12-22,SOLS,Solstice Advanced Materials,Materials,demoted,Market capitalization changes,yes,not_tested
+2025-12-22,MHK,Mohawk Industries,Consumer Discretionary,demoted,Market capitalization changes,yes,not_tested
+2025-12-11,K,Kellanova,Consumer Staples,acquired,Mars acquired Kellanova,yes,not_tested
+2025-11-28,IPG,Interpublic Group,Communication Services,acquired,Omnicom acquired Interpublic Group,yes,not_tested
+2025-11-04,EMN,Eastman Chemical,Materials,demoted,Market capitalization changes,yes,ok
+2025-10-31,KMX,CarMax,Consumer Discretionary,demoted,Market capitalization changes,yes,not_tested
+2025-09-22,ENPH,Enphase Energy,Information Technology,demoted,Market capitalization changes,yes,not_tested
+2025-09-22,CZR,Caesars Entertainment,Consumer Discretionary,demoted,Market capitalization changes,yes,not_tested
+2025-09-22,MKTX,MarketAxess,Financials,demoted,Market capitalization changes,yes,not_tested
+2025-08-28,WBA,Walgreens Boots Alliance,Consumer Staples,acquired,Sycamore Partners acquired Walgreens,yes,not_tested
+2025-07-23,HES,Hess Corporation,Energy,acquired,Chevron acquired Hess,yes,not_tested
+2025-07-18,ANSS,Ansys,Information Technology,acquired,Synopsys acquired Ansys,yes,empty
+2025-07-09,JNPR,Juniper Networks,Information Technology,acquired,Hewlett Packard Enterprise acquired Juniper Networks,yes,empty
+2025-05-19,DFS,Discover Financial,Financials,acquired,Capital One acquired Discover Financial,yes,not_tested
+2025-03-24,BWA,BorgWarner,Consumer Discretionary,demoted,Market capitalization changes,yes,not_tested
+2025-03-24,TFX,Teleflex,Health Care,demoted,Market capitalization changes,yes,not_tested
+2025-03-24,CE,Celanese,Materials,demoted,Market capitalization changes,yes,not_tested
+2025-03-24,FMC,FMC Corporation,Materials,demoted,Market capitalization changes,yes,not_tested
+2024-12-23,QRVO,Qorvo,Information Technology,demoted,Market capitalization changes,yes,not_tested
+2024-12-23,AMTM,Amentum,Industrials,demoted,Market capitalization changes,yes,not_tested
+2024-12-23,CTLT,Catalent,Health Care,acquired,Novo Holdings acquired Catalent,yes,not_tested
+2024-11-26,MRO,Marathon Oil,Energy,acquired,ConocoPhillips acquired Marathon Oil,yes,not_tested
+2024-10-01,BBWI,Bath & Body Works,Consumer Discretionary,demoted,Market capitalization changes,yes,not_tested
+2024-09-23,AAL,American Airlines,Industrials,demoted,Market capitalization changes,yes,not_tested
+2024-09-23,ETSY,Etsy,Consumer Discretionary,demoted,Market capitalization changes,yes,not_tested
+2024-09-23,BIO,Bio-Rad Laboratories,Health Care,demoted,Market capitalization changes,yes,not_tested
+2024-06-24,RHI,Robert Half,Industrials,demoted,Market capitalization changes,yes,not_tested
+2024-06-24,CMA,Comerica,Financials,demoted,Market capitalization changes,yes,not_tested
+2024-06-24,ILMN,Illumina,Health Care,demoted,Market capitalization changes,yes,not_tested
+2024-05-08,PXD,Pioneer Natural Resources,Energy,acquired,ExxonMobil acquired Pioneer Natural Resources,yes,not_tested
+2024-04-03,XRAY,Dentsply Sirona,Health Care,demoted,Market capitalization changes,yes,not_tested
+2024-04-03,VFC,VF Corporation,Consumer Discretionary,demoted,Market capitalization changes,yes,ok
+2024-03-18,WHR,Whirlpool,Consumer Discretionary,demoted,Market capitalization changes,yes,ok
+2024-03-18,ZION,Zions Bancorporation,Financials,demoted,Market capitalization changes,yes,not_tested
+2023-12-18,SEE,Sealed Air,Materials,demoted,Market capitalization changes,yes,not_tested
+2023-12-18,ALK,Alaska Air Group,Industrials,demoted,Market capitalization changes,yes,not_tested
+2023-12-18,SEDG,SolarEdge,Information Technology,demoted,Market capitalization changes,yes,not_tested
+2023-10-18,OGN,Organon & Co.,Health Care,demoted,Market capitalization changes,yes,not_tested
+2023-10-18,ATVI,Activision Blizzard,Communication Services,acquired,Microsoft acquired Activision Blizzard,yes,empty
+2023-10-03,DXC,DXC Technology,Information Technology,demoted,Market capitalization changes,yes,not_tested
+2023-09-18,LNC,Lincoln National,Financials,demoted,Market capitalization changes,yes,not_tested
+2023-09-18,NWL,Newell Brands,Consumer Discretionary,demoted,Market capitalization changes,yes,not_tested
+2023-08-25,AAP,Advance Auto Parts,Consumer Discretionary,demoted,Market capitalization changes (split-off of Kenvue),yes,not_tested
+2023-06-20,DISH,Dish Network,Communication Services,demoted,Market capitalization changes,yes,not_tested
+2023-05-04,FRC,First Republic Bank,Financials,failed,FDIC placed First Republic Bank into receivership,yes,empty
+2023-03-20,LUMN,Lumen Technologies,Communication Services,demoted,Market capitalization changes,yes,ok
+2023-03-15,SBNY,Signature Bank,Financials,failed,FDIC placed Signature Bank into receivership,yes,ticker_reused
+2023-03-15,SIVB,SVB Financial Group,Financials,failed,FDIC placed Silicon Valley Bank into receivership,yes,empty
+2023-01-05,VNO,Vornado Realty Trust,Real Estate,demoted,Market capitalization changes,yes,not_tested
+2022-12-22,ABMD,Abiomed,Health Care,acquired,Johnson & Johnson acquired Abiomed,yes,empty
+2022-12-19,FBHS,Fortune Brands Home & Security,Industrials,demoted,Market capitalization changes,yes,not_tested
+2022-12-19,MBC,MasterBrand,Industrials,demoted,Market capitalization changes (spun off from Fortune Brands),yes,not_tested
+2022-11-01,TWTR,Twitter,Communication Services,acquired,Elon Musk acquired Twitter,yes,empty
+2022-10-12,NLSN,Nielsen Holdings,Industrials,acquired,Elliott Investment Management acquired Nielsen Holdings,yes,not_tested
+2022-10-03,CTXS,Citrix Systems,Information Technology,acquired,Vista Equity Partners acquired Citrix Systems,yes,not_tested
+2022-10-03,DRE,Duke Realty,Real Estate,acquired,Prologis acquired Duke Realty,yes,not_tested
+2022-09-19,PVH,PVH,Consumer Discretionary,demoted,Market capitalization changes,yes,ok
+2022-09-19,PENN,Penn Entertainment,Consumer Discretionary,demoted,Market capitalization changes,yes,ok
+2022-06-21,UA,Under Armour (Class C),Consumer Discretionary,demoted,Market capitalization changes,yes,not_tested
+2022-06-21,UAA,Under Armour (Class A),Consumer Discretionary,demoted,Market capitalization changes,yes,not_tested
+2022-06-21,IPGP,IPG Photonics,Information Technology,demoted,Market capitalization changes,yes,not_tested
+2022-06-08,CERN,Cerner,Health Care,acquired,Oracle acquired Cerner,yes,empty
+2022-04-11,DISCA,Discovery Inc. (Class A),Communication Services,acquired,WarnerMedia and Discovery merged to form Warner Bros. Discovery,yes,not_tested
+2022-04-11,DISCK,Discovery Inc. (Class K),Communication Services,acquired,WarnerMedia and Discovery merged to form Warner Bros. Discovery,yes,not_tested
+2022-04-04,PBCT,People's United Financial,Financials,acquired,M&T Bank acquired People's United Financial,yes,not_tested
+2022-03-02,INFO,IHS Markit,Industrials,acquired,S&P Global acquired IHS Markit,yes,ticker_reused
+2022-02-15,XLNX,Xilinx,Information Technology,acquired,Advanced Micro Devices acquired Xilinx,yes,empty
+2022-02-03,GPS,Gap Inc.,Consumer Discretionary,demoted,Market capitalization changes; ticker renamed GPS to GAP Aug 2024,yes,renamed_to_GAP
+2021-12-20,LEG,Leggett & Platt,Consumer Discretionary,demoted,Market capitalization changes,yes,not_tested
+2021-12-20,HBI,Hanesbrands,Consumer Discretionary,demoted,Market capitalization changes,yes,not_tested
+2021-12-20,WU,Western Union,Financials,demoted,Market capitalization changes,yes,not_tested
+2021-12-14,KSU,Kansas City Southern,Industrials,acquired,Canadian Pacific acquired Kansas City Southern,yes,not_tested
+2021-09-20,PRGO,Perrigo,Health Care,demoted,Market capitalization changes,yes,not_tested
+2021-09-20,UNM,Unum,Financials,demoted,Market capitalization changes,yes,not_tested
+2021-09-20,NOV,Nov Inc.,Energy,demoted,Market capitalization changes,yes,not_tested
+2021-08-30,MXIM,Maxim Integrated,Information Technology,acquired,Analog Devices acquired Maxim Integrated,yes,not_tested
+2021-07-21,ALXN,Alexion Pharmaceuticals,Health Care,acquired,AstraZeneca acquired Alexion Pharmaceuticals,yes,not_tested
+2021-06-04,HFC,HollyFrontier,Energy,demoted,Market capitalization changes,yes,not_tested
+2021-05-14,FLIR,FLIR Systems,Information Technology,acquired,Teledyne Technologies acquired FLIR Systems,yes,not_tested
+2021-04-20,VAR,Varian Medical Systems,Health Care,acquired,Siemens Healthineers acquired Varian Medical Systems,yes,not_tested
+2021-03-22,FLS,Flowserve,Industrials,demoted,Market capitalization changes,yes,not_tested
+2021-03-22,SLG,SL Green Realty,Real Estate,demoted,Market capitalization changes,yes,not_tested
+2021-03-22,XRX,Xerox,Information Technology,demoted,Market capitalization changes,yes,not_tested
+2021-03-22,VNT,Vontier,Industrials,demoted,Market capitalization changes,yes,not_tested
+2021-02-12,FTI,TechnipFMC,Energy,corporate_action,Corporate spin-off of Technip Energies; company continued trading,no,not_tested
+2021-01-21,CXO,Concho Resources,Energy,acquired,ConocoPhillips acquired Concho Resources,yes,not_tested
+2021-01-07,TIF,Tiffany & Co.,Consumer Discretionary,acquired,LVMH acquired Tiffany & Co.,yes,not_tested
+2020-12-21,AIV,Aimco,Real Estate,corporate_action,Aimco completed spin-off of Apartment Income REIT; company continued trading,no,not_tested
+2020-10-12,NBL,Noble Energy,Energy,acquired,Chevron acquired Noble Energy,yes,not_tested
+2020-10-07,ETFC,E-Trade,Financials,acquired,Morgan Stanley acquired E-Trade,yes,not_tested
+2020-09-21,HRB,H&R Block,Consumer Discretionary,demoted,Market capitalization changes,yes,ok
+2020-09-21,COTY,Coty,Consumer Staples,demoted,Market capitalization changes,yes,ok
+2020-09-21,KSS,Kohl's,Consumer Discretionary,demoted,Market capitalization changes,yes,ok
+2020-06-22,ADS,Alliance Data Systems,Financials,demoted,Market capitalization changes,yes,not_tested
+2020-06-22,HOG,Harley-Davidson,Consumer Discretionary,demoted,Market capitalization changes,yes,ok
+2020-06-22,JWN,Nordstrom,Consumer Discretionary,demoted,Market capitalization changes; later taken private May 2025,yes,empty
+2020-05-22,HP,Helmerich & Payne,Energy,demoted,Market capitalization changes,yes,not_tested
+2020-05-12,CPRI,Capri Holdings,Consumer Discretionary,demoted,Market capitalization changes,yes,not_tested
+2020-05-12,AGN,Allergan,Health Care,acquired,AbbVie acquired Allergan,yes,empty
+2020-04-06,M,Macy's,Consumer Discretionary,demoted,Market capitalization changes,yes,ok
+2020-04-06,RTN,Raytheon Company,Industrials,acquired,United Technologies merged with Raytheon to form RTX,yes,not_tested
+2020-04-01,ARNC,Arconic,Industrials,corporate_action,Arconic separated into Howmet and Arconic; Arconic continued trading,no,not_tested
+2020-03-03,XEC,Cimarex Energy,Energy,demoted,Market capitalization changes; later acquired by Devon 2023,yes,empty
+2020-01-28,WCG,WellCare,Health Care,acquired,Centene acquired WellCare,yes,not_tested
+2019-12-23,AMG,Affiliated Managers Group,Financials,demoted,Market capitalization changes,yes,not_tested
+2019-12-23,TRIP,TripAdvisor,Consumer Discretionary,demoted,Market capitalization changes,yes,not_tested
+2019-12-23,MAC,Macerich,Real Estate,demoted,Market capitalization changes,yes,not_tested
+2019-12-09,STI,SunTrust Banks,Financials,acquired,BB&T acquired SunTrust to form Truist,yes,not_tested
+2019-12-05,VIAB,Viacom,Communication Services,acquired,CBS acquired Viacom to form ViacomCBS,yes,not_tested
+2019-11-21,CELG,Celgene,Health Care,acquired,Bristol-Myers Squibb acquired Celgene,yes,empty
+2019-10-03,NKTR,Nektar Therapeutics,Health Care,demoted,Market capitalization changes,yes,not_tested
+2019-09-26,JEF,Jefferies Financial Group,Financials,corporate_action,Spectrum Brands spun off Jefferies Financial Group; company continued trading,no,not_tested
+2019-09-23,TSS,TSYS,Financials,acquired,Global Payments acquired TSYS,yes,not_tested
+2019-08-09,APC,Anadarko Petroleum,Energy,acquired,Occidental Petroleum acquired Anadarko Petroleum,yes,not_tested
+2019-08-09,FL,Foot Locker,Consumer Discretionary,demoted,Market capitalization changes,yes,not_tested
+2019-07-15,RHT,Red Hat,Information Technology,acquired,IBM acquired Red Hat,yes,empty
+2019-07-01,LLL,L3 Technologies,Industrials,acquired,Harris Corporation acquired L3 Technologies,yes,not_tested
+2019-06-11,BMS,Bemis,Materials,corporate_action,Bemis merged with Amcor and renamed Amcor; same company continued,no,not_tested
+2019-06-07,MAT,Mattel,Consumer Discretionary,demoted,Market capitalization changes,yes,not_tested
+2019-06-03,DWDP,DuPont,Materials,corporate_action,DowDuPont spun off Corteva and renamed itself DuPont; same company continued,no,not_tested
+2019-06-03,FLR,Fluor Corporation,Industrials,demoted,Market capitalization changes,yes,not_tested
+2019-04-02,BHF,Brighthouse Financial,Financials,demoted,Market capitalization changes,yes,not_tested
+2019-03-20,TFCFA,21st Century Fox (Class A),Communication Services,acquired,Disney acquired 21st Century Fox; Fox Corp spun off,yes,not_tested
+2019-03-20,TFCF,21st Century Fox (Class B),Communication Services,acquired,Disney acquired 21st Century Fox; Fox Corp spun off,yes,not_tested
+2019-02-27,GT,Goodyear Tire & Rubber,Consumer Discretionary,demoted,Market capitalization changes,yes,not_tested
+2019-02-15,NFX,Newfield Exploration,Energy,acquired,Encana acquired Newfield Exploration,yes,not_tested
+2019-01-18,PCG,PG&E,Utilities,failed,PG&E filed for bankruptcy (Chapter 11); later emerged and still trades,yes,ok
+2019-01-02,SCG,SCANA,Utilities,acquired,Dominion Energy acquired SCANA,yes,not_tested
+2018-12-24,ESRX,Express Scripts,Health Care,acquired,Cigna acquired Express Scripts,yes,empty
+2018-12-03,COL,Rockwell Collins,Industrials,acquired,United Technologies acquired Rockwell Collins,yes,not_tested
+2018-12-03,AET,Aetna,Health Care,acquired,CVS acquired Aetna,yes,empty
+2018-12-03,SRCL,Stericycle,Industrials,demoted,Market capitalization changes,yes,not_tested
+2018-11-13,EQT,EQT Corporation,Energy,corporate_action,EQT completed spin-off of Equitrans; company continued trading and later rejoined index,no,not_tested
+2018-11-06,CA,CA Technologies,Information Technology,acquired,Broadcom acquired CA Technologies,yes,empty
+2018-10-11,EVHC,Envision Healthcare,Health Care,acquired,KKR acquired Envision Healthcare,yes,not_tested
+2018-10-01,ANDV,Andeavor,Energy,acquired,Marathon Petroleum acquired Andeavor,yes,empty
+2018-09-14,XL,XL Group,Financials,acquired,AXA acquired XL Group,yes,not_tested
+2018-08-28,GGP,GGP Inc.,Real Estate,acquired,Brookfield Property Partners acquired GGP,yes,not_tested
+2018-07-02,DPS,Dr Pepper Snapple Group,Consumer Staples,acquired,Keurig Green Mountain acquired Dr Pepper Snapple,yes,empty
+2018-06-20,TWX,Time Warner,Communication Services,acquired,AT&T acquired Time Warner,yes,empty
+2018-06-18,RRC,Range Resources,Energy,demoted,Market capitalization changes,yes,not_tested
+2018-06-18,AYI,Acuity Brands,Industrials,demoted,Market capitalization changes,yes,not_tested
+2018-06-07,MON,Monsanto,Materials,acquired,Bayer acquired Monsanto,yes,empty
+2018-06-05,NAVI,Navient,Financials,demoted,Market capitalization changes (Evergy formation listed as reason),yes,not_tested
+2018-05-31,WYN,Wyndham Worldwide,Consumer Discretionary,corporate_action,Wyndham completed spin-off of Wyndham Hotels; company continued trading,no,not_tested
+2018-04-04,CSRA,CSRA,Information Technology,acquired,General Dynamics acquired CSRA,yes,not_tested
+2018-03-19,SIG,Signet Jewelers,Consumer Discretionary,demoted,Market capitalization changes,yes,not_tested
+2018-03-19,PDCO,Patterson Companies,Health Care,demoted,Market capitalization changes,yes,not_tested
+2018-03-19,CHK,Chesapeake Energy,Energy,demoted,Market capitalization changes; later Chapter 11 in 2020 and merged into Expand Energy 2024,yes,empty
+2018-03-07,SNI,Scripps Networks Interactive,Communication Services,acquired,Discovery Communications acquired Scripps Networks,yes,not_tested
+2018-01-03,BCR,CR Bard,Health Care,acquired,Becton Dickinson acquired CR Bard,yes,not_tested
+2017-11-15,Q,QuintilesIMS,Health Care,corporate_action,QuintilesIMS renamed IQVIA and changed ticker Q to IQV; same company continued,no,not_tested
+2017-10-13,LVLT,Level 3 Communications,Communication Services,acquired,CenturyLink acquired Level 3 Communications,yes,empty
+2017-09-18,SPLS,Staples,Consumer Discretionary,acquired,Sycamore Partners acquired Staples,yes,ticker_reused
+2017-09-01,DOW,Dow Chemical,Materials,corporate_action,Dow Chemical renamed DowDuPont; same company continued,no,not_tested
+2017-09-01,DD,DuPont,Materials,acquired,Dow Chemical acquired DuPont (DowDuPont merger),yes,not_tested
+2017-08-29,WFM,Whole Foods Market,Consumer Staples,acquired,Amazon acquired Whole Foods Market,yes,empty
+2017-08-08,AN,AutoNation,Consumer Discretionary,demoted,Market capitalization changes (Brighthouse spin-off listed as reason),yes,not_tested
+2017-07-26,RIG,Transocean,Energy,demoted,Market capitalization changes,yes,not_tested
+2017-07-26,BBBY,Bed Bath & Beyond,Consumer Discretionary,demoted,Market capitalization changes,yes,not_tested
+2017-07-26,MUR,Murphy Oil,Energy,demoted,Market capitalization changes,yes,not_tested
+2017-07-26,MNK,Mallinckrodt,Health Care,demoted,Market capitalization changes,yes,not_tested
+2017-07-26,RAI,Reynolds American,Consumer Staples,acquired,British American Tobacco acquired Reynolds American,yes,not_tested
+2017-07-07,BHI,Baker Hughes,Energy,acquired,Baker Hughes merged with GE Oil & Gas to form a new company,yes,not_tested
+2017-06-19,YHOO,Yahoo!,Communication Services,acquired,Verizon acquired Yahoo operations; remainder became Altaba,yes,not_tested
+2017-06-19,TDC,Teradata,Information Technology,demoted,Market capitalization changes,yes,not_tested
+2017-06-19,R,Ryder System,Industrials,demoted,Market capitalization changes,yes,not_tested
+2017-06-19,MJN,Mead Johnson,Consumer Staples,acquired,Reckitt Benckiser acquired Mead Johnson Nutrition,yes,not_tested
+2017-06-02,TGNA,Tegna,Communication Services,corporate_action,Tegna completed spin-off of Cars.com; company continued trading,no,not_tested
+2017-04-05,DNB,Dun & Bradstreet,Industrials,demoted,Market capitalization changes (Gartner acquired CEB listed as reason),yes,not_tested
+2017-04-04,SWN,Southwestern Energy,Energy,demoted,Market capitalization changes; later merged into Expand Energy 2024,yes,empty

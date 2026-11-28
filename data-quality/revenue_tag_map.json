@@ -1,0 +1,1914 @@
+{
+ "AAPL": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2023-09-30": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2024-09-28": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2025-09-27": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2026-09-26": "RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 1,
+   "Revenues": 2,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2023-09-30": 383285000000.0,
+   "2024-09-30": 391035000000.0,
+   "2025-09-30": 416161000000.0,
+   "2026-09-30": 478834000000.0
+  }
+ },
+ "ABBV": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2023-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2024-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2025-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 4,
+   "Revenues": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 2,
+   "Revenues": 1,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 58054000000.0,
+   "2023-12-31": 54318000000.0,
+   "2024-12-31": 56334000000.0,
+   "2025-12-31": 61160000000.0
+  }
+ },
+ "ACN": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2023-08-31": "Revenues",
+   "2024-08-31": "Revenues",
+   "2025-08-31": "Revenues",
+   "2026-08-31": "Revenues"
+  },
+  "tag_matches": {
+   "Revenues": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 1,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 2,
+   "Revenues": 0,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2023-08-31": 64111745000.0,
+   "2024-08-31": 64896464000.0,
+   "2025-08-31": 69672977000.0,
+   "2026-08-31": 74183445000.0
+  }
+ },
+ "AEE": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "RevenueFromContractWithCustomerIncludingAssessedTax",
+   "2023-12-31": "RevenueFromContractWithCustomerIncludingAssessedTax",
+   "2024-12-31": "RevenueFromContractWithCustomerIncludingAssessedTax",
+   "2025-12-31": "RevenueFromContractWithCustomerIncludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 4,
+   "Revenues": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 2,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 0,
+   "Revenues": 1,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 7957000000.0,
+   "2023-12-31": 7500000000.0,
+   "2024-12-31": 7623000000.0,
+   "2025-12-31": 8799000000.0
+  }
+ },
+ "AES": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "Revenues",
+   "2023-12-31": "Revenues",
+   "2024-12-31": "Revenues",
+   "2025-12-31": "Revenues"
+  },
+  "tag_matches": {
+   "Revenues": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 1,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 2,
+   "Revenues": 0,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 12617000000.0,
+   "2023-12-31": 12668000000.0,
+   "2024-12-31": 12278000000.0,
+   "2025-12-31": 12233000000.0
+  }
+ },
+ "AKAM": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "RevenueFromContractWithCustomerIncludingAssessedTax",
+   "2023-12-31": "RevenueFromContractWithCustomerIncludingAssessedTax",
+   "2024-12-31": "RevenueFromContractWithCustomerIncludingAssessedTax",
+   "2025-12-31": "RevenueFromContractWithCustomerIncludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 1,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 0,
+   "Revenues": 2,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 3616654000.0,
+   "2023-12-31": 3811920000.0,
+   "2024-12-31": 3991168000.0,
+   "2025-12-31": 4208175000.0
+  }
+ },
+ "AMD": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2023-12-30": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2024-12-28": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2025-12-27": "RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 1,
+   "Revenues": 2,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 23601000000.0,
+   "2023-12-31": 22680000000.0,
+   "2024-12-31": 25785000000.0,
+   "2025-12-31": 34639000000.0
+  }
+ },
+ "AMZN": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2023-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2024-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2025-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 1,
+   "Revenues": 2,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 513983000000.0,
+   "2023-12-31": 574785000000.0,
+   "2024-12-31": 637959000000.0,
+   "2025-12-31": 716924000000.0
+  }
+ },
+ "AVGO": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-10-30": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2023-10-29": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2024-11-03": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2025-11-02": "RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 1,
+   "Revenues": 2,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-10-31": 33203000000.0,
+   "2023-10-31": 35819000000.0,
+   "2024-10-31": 51574000000.0,
+   "2025-10-31": 63887000000.0
+  }
+ },
+ "AVY": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2023-12-30": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2024-12-28": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2025-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 1,
+   "Revenues": 2,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 9039300000.0,
+   "2023-12-31": 8364300000.0,
+   "2024-12-31": 8755700000.0,
+   "2025-12-31": 8855500000.0
+  }
+ },
+ "BAC": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "Revenues",
+   "2025-12-31": "Revenues"
+  },
+  "tag_matches": {
+   "Revenues": 2
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 1,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 2,
+   "Revenues": 0,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 94950000000.0,
+   "2023-12-31": 102769000000.0,
+   "2024-12-31": 105856000000.0,
+   "2025-12-31": 113097000000.0
+  }
+ },
+ "BRO": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "Revenues",
+   "2023-12-31": "Revenues",
+   "2024-12-31": "Revenues",
+   "2025-12-31": "Revenues"
+  },
+  "tag_matches": {
+   "Revenues": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 1,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 2,
+   "Revenues": 0,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 3563000000.0,
+   "2023-12-31": 4199000000.0,
+   "2024-12-31": 4705000000.0,
+   "2025-12-31": 5763000000.0
+  }
+ },
+ "BURL": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2023-01-28": "Revenues",
+   "2024-02-03": "Revenues",
+   "2025-02-01": "Revenues",
+   "2026-01-31": "Revenues"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 4,
+   "Revenues": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 2,
+   "Revenues": 1,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2023-01-31": 8702604000.0,
+   "2024-01-31": 9727467000.0,
+   "2025-01-31": 10634823000.0,
+   "2026-01-31": 11566910000.0
+  }
+ },
+ "CARR": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2024-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2025-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 2
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 1,
+   "Revenues": 2,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 17288000000.0,
+   "2023-12-31": 18951000000.0,
+   "2024-12-31": 22486000000.0,
+   "2025-12-31": 21747000000.0
+  }
+ },
+ "CDW": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2023-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2024-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2025-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 1,
+   "Revenues": 2,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 23748700000.0,
+   "2023-12-31": 21376000000.0,
+   "2024-12-31": 20998700000.0,
+   "2025-12-31": 22424100000.0
+  }
+ },
+ "CFG": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "Revenues",
+   "2023-12-31": "Revenues",
+   "2024-12-31": "Revenues",
+   "2025-12-31": "Revenues"
+  },
+  "tag_matches": {
+   "Revenues": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 1,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 2,
+   "Revenues": 0,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 8021000000.0,
+   "2023-12-31": 8224000000.0,
+   "2024-12-31": 7809000000.0,
+   "2025-12-31": 8247000000.0
+  }
+ },
+ "CMS": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "Revenues",
+   "2023-12-31": "Revenues",
+   "2024-12-31": "Revenues",
+   "2025-12-31": "Revenues"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 3,
+   "Revenues": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 1,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 2,
+   "Revenues": 0,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 8596000000.0,
+   "2023-12-31": 7462000000.0,
+   "2024-12-31": 7515000000.0,
+   "2025-12-31": 8539000000.0
+  }
+ },
+ "COST": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2023-09-03": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2024-09-01": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2025-08-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2026-08-30": "RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 4,
+   "Revenues": 3
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 2,
+   "Revenues": 1,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2023-08-31": 242290000000.0,
+   "2024-08-31": 254453000000.0,
+   "2025-08-31": 275235000000.0,
+   "2026-08-31": 303154000000.0
+  }
+ },
+ "CRL": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2023-12-30": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2024-12-28": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2025-12-27": "RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 1,
+   "Revenues": 2,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 3976060000.0,
+   "2023-12-31": 4129409000.0,
+   "2024-12-31": 4049989000.0,
+   "2025-12-31": 4015382000.0
+  }
+ },
+ "CRM": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2023-01-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2024-01-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2025-01-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2026-01-31": "RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 1,
+   "Revenues": 2,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2023-01-31": 31352000000.0,
+   "2024-01-31": 34857000000.0,
+   "2025-01-31": 37895000000.0,
+   "2026-01-31": 41525000000.0
+  }
+ },
+ "CSCO": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2023-07-29": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2024-07-27": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2025-07-26": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2026-07-25": "RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 1,
+   "Revenues": 2,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2023-07-31": 56998000000.0,
+   "2024-07-31": 53803000000.0,
+   "2025-07-31": 56654000000.0,
+   "2026-07-31": 63325000000.0
+  }
+ },
+ "CVX": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2023-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2024-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2025-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 4,
+   "Revenues": 2
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 2,
+   "Revenues": 1,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 235717000000.0,
+   "2023-12-31": 196913000000.0,
+   "2024-12-31": 193414000000.0,
+   "2025-12-31": 184432000000.0
+  }
+ },
+ "DECK": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2023-03-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2024-03-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2025-03-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2026-03-31": "RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 1,
+   "Revenues": 2,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2023-03-31": 3627286000.0,
+   "2024-03-31": 4287763000.0,
+   "2025-03-31": 4985612000.0,
+   "2026-03-31": 5472296000.0
+  }
+ },
+ "DVA": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "Revenues",
+   "2023-12-31": "Revenues",
+   "2024-12-31": "Revenues",
+   "2025-12-31": "Revenues"
+  },
+  "tag_matches": {
+   "Revenues": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 1,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 2,
+   "Revenues": 0,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 11609894000.0,
+   "2023-12-31": 12140147000.0,
+   "2024-12-31": 12815550000.0,
+   "2025-12-31": 13643069000.0
+  }
+ },
+ "DVN": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "Revenues",
+   "2023-12-31": "Revenues",
+   "2024-12-31": "Revenues",
+   "2025-12-31": "Revenues"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 3,
+   "Revenues": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 1,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 2,
+   "Revenues": 0,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 19169000000.0,
+   "2023-12-31": 15258000000.0,
+   "2024-12-31": 15940000000.0,
+   "2025-12-31": 17188000000.0
+  }
+ },
+ "EMN": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "Revenues",
+   "2023-12-31": "Revenues",
+   "2024-12-31": "Revenues",
+   "2025-12-31": "Revenues"
+  },
+  "tag_matches": {
+   "Revenues": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 1,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 2,
+   "Revenues": 0,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 10580000000.0,
+   "2023-12-31": 9210000000.0,
+   "2024-12-31": 9382000000.0,
+   "2025-12-31": 8752000000.0
+  }
+ },
+ "EQT": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2023-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2024-12-31": "Revenues"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 2,
+   "Revenues": 1
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 2,
+   "Revenues": 1,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 12140621000.0,
+   "2023-12-31": 5069982000.0,
+   "2024-12-31": 5222192000.0,
+   "2025-12-31": 8353217000.0
+  }
+ },
+ "EXPD": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2023-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2024-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2025-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 1,
+   "Revenues": 2,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 17071284000.0,
+   "2023-12-31": 9300110000.0,
+   "2024-12-31": 10600515000.0,
+   "2025-12-31": 11069009000.0
+  }
+ },
+ "FAST": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2023-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2024-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2025-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 1,
+   "Revenues": 2,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 6980600000.0,
+   "2023-12-31": 7346700000.0,
+   "2024-12-31": 7546000000.0,
+   "2025-12-31": 8200500000.0
+  }
+ },
+ "GOOGL": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2023-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2024-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2025-12-31": "Revenues"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 3,
+   "Revenues": 3
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 2,
+   "Revenues": 1,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 282836000000.0,
+   "2023-12-31": 307394000000.0,
+   "2024-12-31": 350018000000.0,
+   "2025-12-31": 402836000000.0
+  }
+ },
+ "GWW": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2023-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2024-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2025-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 1,
+   "Revenues": 2,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 15228000000.0,
+   "2023-12-31": 16478000000.0,
+   "2024-12-31": 17168000000.0,
+   "2025-12-31": 17942000000.0
+  }
+ },
+ "HD": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2023-01-29": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2024-01-28": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2025-02-02": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2026-02-01": "RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 1,
+   "Revenues": 2,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2023-01-31": 157403000000.0,
+   "2024-01-31": 152669000000.0,
+   "2025-01-31": 159514000000.0,
+   "2026-01-31": 164683000000.0
+  }
+ },
+ "HRL": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-10-30": "RevenueFromContractWithCustomerIncludingAssessedTax",
+   "2023-10-29": "RevenueFromContractWithCustomerIncludingAssessedTax",
+   "2024-10-27": "RevenueFromContractWithCustomerIncludingAssessedTax",
+   "2025-10-26": "RevenueFromContractWithCustomerIncludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 1,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 0,
+   "Revenues": 2,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-10-31": 12458806000.0,
+   "2023-10-31": 12110010000.0,
+   "2024-10-31": 11920797000.0,
+   "2025-10-31": 12106160000.0
+  }
+ },
+ "IQV": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2023-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2024-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2025-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 1,
+   "Revenues": 2,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 14410000000.0,
+   "2023-12-31": 14984000000.0,
+   "2024-12-31": 15405000000.0,
+   "2025-12-31": 16310000000.0
+  }
+ },
+ "JNJ": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2023-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2024-12-29": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2025-12-28": "RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 3
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 1,
+   "Revenues": 2,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 79990000000.0,
+   "2023-12-31": 85159000000.0,
+   "2024-12-31": 88821000000.0,
+   "2025-12-31": 94193000000.0
+  }
+ },
+ "JPM": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "Revenues",
+   "2023-12-31": "Revenues",
+   "2025-12-31": "Revenues"
+  },
+  "tag_matches": {
+   "Revenues": 3
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 1,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 2,
+   "Revenues": 0,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 127727000000.0,
+   "2023-12-31": 154952000000.0,
+   "2024-12-31": 169439000000.0,
+   "2025-12-31": 181847000000.0
+  }
+ },
+ "KDP": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2023-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2024-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2025-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 1,
+   "Revenues": 2,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 14057000000.0,
+   "2023-12-31": 14814000000.0,
+   "2024-12-31": 15351000000.0,
+   "2025-12-31": 16603000000.0
+  }
+ },
+ "KEYS": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-10-31": "RevenueFromContractWithCustomerIncludingAssessedTax",
+   "2023-10-31": "RevenueFromContractWithCustomerIncludingAssessedTax",
+   "2024-10-31": "RevenueFromContractWithCustomerIncludingAssessedTax",
+   "2025-10-31": "RevenueFromContractWithCustomerIncludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 4,
+   "Revenues": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 2,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 0,
+   "Revenues": 1,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-10-31": 5420000000.0,
+   "2023-10-31": 5464000000.0,
+   "2024-10-31": 4979000000.0,
+   "2025-10-31": 5375000000.0
+  }
+ },
+ "KO": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "Revenues",
+   "2023-12-31": "Revenues",
+   "2024-12-31": "Revenues",
+   "2025-12-31": "Revenues"
+  },
+  "tag_matches": {
+   "Revenues": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 1,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 2,
+   "Revenues": 0,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 43004000000.0,
+   "2023-12-31": 45754000000.0,
+   "2024-12-31": 47061000000.0,
+   "2025-12-31": 47941000000.0
+  }
+ },
+ "LEN": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-11-30": "Revenues",
+   "2023-11-30": "Revenues",
+   "2024-11-30": "Revenues",
+   "2025-11-30": "Revenues"
+  },
+  "tag_matches": {
+   "Revenues": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 1,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 2,
+   "Revenues": 0,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-11-30": 33671010000.0,
+   "2023-11-30": 34233366000.0,
+   "2024-11-30": 35441452000.0,
+   "2025-11-30": 34186934000.0
+  }
+ },
+ "LLY": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "Revenues",
+   "2023-12-31": "Revenues",
+   "2024-12-31": "Revenues",
+   "2025-12-31": "Revenues"
+  },
+  "tag_matches": {
+   "Revenues": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 1,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 2,
+   "Revenues": 0,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 28541400000.0,
+   "2023-12-31": 34124000000.0,
+   "2024-12-31": 45043000000.0,
+   "2025-12-31": 65179000000.0
+  }
+ },
+ "LPLA": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "Revenues",
+   "2023-12-31": "Revenues",
+   "2024-12-31": "Revenues",
+   "2025-12-31": "Revenues"
+  },
+  "tag_matches": {
+   "Revenues": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 1,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 2,
+   "Revenues": 0,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 8600825000.0,
+   "2023-12-31": 10052848000.0,
+   "2024-12-31": 12385107000.0,
+   "2025-12-31": 16989479000.0
+  }
+ },
+ "LULU": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2023-01-29": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2024-01-28": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2025-02-02": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2026-02-01": "RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 1,
+   "Revenues": 2,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2023-01-31": 8110518000.0,
+   "2024-01-31": 9619278000.0,
+   "2025-01-31": 10588126000.0,
+   "2026-01-31": 11102600000.0
+  }
+ },
+ "MA": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "Revenues",
+   "2023-12-31": "Revenues",
+   "2024-12-31": "Revenues",
+   "2025-12-31": "Revenues"
+  },
+  "tag_matches": {
+   "Revenues": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 1,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 2,
+   "Revenues": 0,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 22237000000.0,
+   "2023-12-31": 25098000000.0,
+   "2024-12-31": 28167000000.0,
+   "2025-12-31": 32791000000.0
+  }
+ },
+ "META": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2023-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2024-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2025-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 1,
+   "Revenues": 2,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 116609000000.0,
+   "2023-12-31": 134902000000.0,
+   "2024-12-31": 164501000000.0,
+   "2025-12-31": 200966000000.0
+  }
+ },
+ "MRK": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "Revenues",
+   "2023-12-31": "Revenues",
+   "2024-12-31": "Revenues",
+   "2025-12-31": "Revenues"
+  },
+  "tag_matches": {
+   "Revenues": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 1,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 2,
+   "Revenues": 0,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 59283000000.0,
+   "2023-12-31": 60115000000.0,
+   "2024-12-31": 64168000000.0,
+   "2025-12-31": 65011000000.0
+  }
+ },
+ "MSFT": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2023-06-30": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2024-06-30": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2025-06-30": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2026-06-30": "RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 1,
+   "Revenues": 2,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2023-06-30": 211915000000.0,
+   "2024-06-30": 245122000000.0,
+   "2025-06-30": 281724000000.0,
+   "2026-06-30": 331839000000.0
+  }
+ },
+ "NFLX": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "Revenues",
+   "2023-12-31": "Revenues",
+   "2024-12-31": "Revenues",
+   "2025-12-31": "Revenues"
+  },
+  "tag_matches": {
+   "Revenues": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 1,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 2,
+   "Revenues": 0,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 31615550000.0,
+   "2023-12-31": 33723297000.0,
+   "2024-12-31": 39000966000.0,
+   "2025-12-31": 45183036000.0
+  }
+ },
+ "NTAP": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2023-04-28": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2024-04-26": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2025-04-25": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2026-04-24": "RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 1,
+   "Revenues": 2,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2023-04-30": 6362000000.0,
+   "2024-04-30": 6268000000.0,
+   "2025-04-30": 6572000000.0,
+   "2026-04-30": 6925000000.0
+  }
+ },
+ "NUE": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2023-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2024-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2025-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 1,
+   "Revenues": 2,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 41512000000.0,
+   "2023-12-31": 34714000000.0,
+   "2024-12-31": 30734000000.0,
+   "2025-12-31": 32494000000.0
+  }
+ },
+ "NVDA": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2023-01-29": "Revenues",
+   "2024-01-28": "Revenues",
+   "2025-01-26": "Revenues",
+   "2026-01-25": "Revenues"
+  },
+  "tag_matches": {
+   "Revenues": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 1,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 2,
+   "Revenues": 0,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2023-01-31": 26974000000.0,
+   "2024-01-31": 60922000000.0,
+   "2025-01-31": 130497000000.0,
+   "2026-01-31": 215938000000.0
+  }
+ },
+ "ODFL": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "RevenueFromContractWithCustomerIncludingAssessedTax",
+   "2023-12-31": "RevenueFromContractWithCustomerIncludingAssessedTax",
+   "2024-12-31": "RevenueFromContractWithCustomerIncludingAssessedTax",
+   "2025-12-31": "RevenueFromContractWithCustomerIncludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 1,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 0,
+   "Revenues": 2,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 6260077000.0,
+   "2023-12-31": 5866152000.0,
+   "2024-12-31": 5814810000.0,
+   "2025-12-31": 5496389000.0
+  }
+ },
+ "ORCL": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2023-05-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2024-05-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2025-05-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2026-05-31": "RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 4,
+   "Revenues": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 2,
+   "Revenues": 1,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2023-05-31": 49954000000.0,
+   "2024-05-31": 52961000000.0,
+   "2025-05-31": 57399000000.0,
+   "2026-05-31": 67357000000.0
+  }
+ },
+ "OVV": {
+  "error": "no yfinance Total Revenue"
+ },
+ "PEP": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "Revenues",
+   "2023-12-30": "Revenues",
+   "2024-12-28": "Revenues",
+   "2025-12-27": "Revenues"
+  },
+  "tag_matches": {
+   "Revenues": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 1,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 2,
+   "Revenues": 0,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 86392000000.0,
+   "2023-12-31": 91471000000.0,
+   "2024-12-31": 91854000000.0,
+   "2025-12-31": 93925000000.0
+  }
+ },
+ "PG": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2023-06-30": "Revenues",
+   "2024-06-30": "Revenues",
+   "2025-06-30": "Revenues",
+   "2026-06-30": "Revenues"
+  },
+  "tag_matches": {
+   "Revenues": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 1,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 2,
+   "Revenues": 0,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2023-06-30": 82006000000.0,
+   "2024-06-30": 84039000000.0,
+   "2025-06-30": 84284000000.0,
+   "2026-06-30": 87032000000.0
+  }
+ },
+ "PPL": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "Revenues",
+   "2023-12-31": "Revenues",
+   "2024-12-31": "Revenues",
+   "2025-12-31": "Revenues"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 4,
+   "Revenues": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 2,
+   "Revenues": 1,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 7902000000.0,
+   "2023-12-31": 8312000000.0,
+   "2024-12-31": 8462000000.0,
+   "2025-12-31": 9042000000.0
+  }
+ },
+ "QCOM": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2023-09-24": "Revenues",
+   "2024-09-29": "Revenues",
+   "2025-09-28": "Revenues",
+   "2026-09-27": "Revenues"
+  },
+  "tag_matches": {
+   "Revenues": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 1,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 2,
+   "Revenues": 0,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2023-09-30": 35820000000.0,
+   "2024-09-30": 38962000000.0,
+   "2025-09-30": 44284000000.0,
+   "2026-09-30": 43120000000.0
+  }
+ },
+ "RF": {
+  "compared_years": 0,
+  "per_year_winner": {},
+  "tag_matches": {},
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 1,
+   "Revenues": 2,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 7165000000.0,
+   "2023-12-31": 7576000000.0,
+   "2024-12-31": 7083000000.0,
+   "2025-12-31": 7526000000.0
+  }
+ },
+ "RJF": {
+  "compared_years": 4,
+  "per_year_winner": {},
+  "tag_matches": {},
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 1,
+   "Revenues": 2,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-09-30": 10851000000.0,
+   "2023-09-30": 11468000000.0,
+   "2024-09-30": 12639000000.0,
+   "2025-09-30": 13842000000.0
+  }
+ },
+ "ROL": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2023-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2024-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2025-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 1,
+   "Revenues": 2,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 2695823000.0,
+   "2023-12-31": 3073278000.0,
+   "2024-12-31": 3388708000.0,
+   "2025-12-31": 3761050000.0
+  }
+ },
+ "SJM": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2023-04-30": "RevenueFromContractWithCustomerIncludingAssessedTax",
+   "2024-04-30": "RevenueFromContractWithCustomerIncludingAssessedTax",
+   "2025-04-30": "RevenueFromContractWithCustomerIncludingAssessedTax",
+   "2026-04-30": "RevenueFromContractWithCustomerIncludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 1,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 0,
+   "Revenues": 2,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2023-04-30": 8529200000.0,
+   "2024-04-30": 8178700000.0,
+   "2025-04-30": 8726100000.0,
+   "2026-04-30": 9050900000.0
+  }
+ },
+ "STLD": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "Revenues",
+   "2023-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2024-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2025-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 3,
+   "Revenues": 1
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 2,
+   "Revenues": 1,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 22260774000.0,
+   "2023-12-31": 18795316000.0,
+   "2024-12-31": 17540390000.0,
+   "2025-12-31": 18176581000.0
+  }
+ },
+ "TECH": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2023-06-30": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2024-06-30": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2025-06-30": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2026-06-30": "RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 4,
+   "Revenues": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 2,
+   "Revenues": 1,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2023-06-30": 1136702000.0,
+   "2024-06-30": 1159060000.0,
+   "2025-06-30": 1219635000.0,
+   "2026-06-30": 1215039000.0
+  }
+ },
+ "TER": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "Revenues",
+   "2023-12-31": "Revenues",
+   "2024-12-31": "Revenues",
+   "2025-12-31": "Revenues"
+  },
+  "tag_matches": {
+   "Revenues": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 1,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 2,
+   "Revenues": 0,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 3155045000.0,
+   "2023-12-31": 2676298000.0,
+   "2024-12-31": 2819880000.0,
+   "2025-12-31": 3190024000.0
+  }
+ },
+ "TXN": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2023-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2024-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2025-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 1,
+   "Revenues": 2,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 20028000000.0,
+   "2023-12-31": 17519000000.0,
+   "2024-12-31": 15641000000.0,
+   "2025-12-31": 17682000000.0
+  }
+ },
+ "UHS": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2023-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2024-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2025-12-31": "RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 1,
+   "Revenues": 2,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 13399370000.0,
+   "2023-12-31": 14281976000.0,
+   "2024-12-31": 15827935000.0,
+   "2025-12-31": 17364829000.0
+  }
+ },
+ "ULTA": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2023-01-28": "Revenues",
+   "2024-02-03": "Revenues",
+   "2025-02-01": "Revenues",
+   "2026-01-31": "Revenues"
+  },
+  "tag_matches": {
+   "Revenues": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 1,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 2,
+   "Revenues": 0,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2023-01-31": 10208580000.0,
+   "2024-01-31": 11207303000.0,
+   "2025-01-31": 11295654000.0,
+   "2026-01-31": 12392820000.0
+  }
+ },
+ "UNH": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2022-12-31": "Revenues",
+   "2023-12-31": "Revenues",
+   "2024-12-31": "Revenues",
+   "2025-12-31": "Revenues"
+  },
+  "tag_matches": {
+   "Revenues": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 1,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 2,
+   "Revenues": 0,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 324162000000.0,
+   "2023-12-31": 371622000000.0,
+   "2024-12-31": 400278000000.0,
+   "2025-12-31": 447567000000.0
+  }
+ },
+ "V": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2023-09-30": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2024-09-30": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2025-09-30": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "2026-09-30": "RevenueFromContractWithCustomerExcludingAssessedTax"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 1,
+   "Revenues": 2,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2023-09-30": 32653000000.0,
+   "2024-09-30": 35926000000.0,
+   "2025-09-30": 40000000000.0,
+   "2026-09-30": 45903000000.0
+  }
+ },
+ "WMT": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2023-01-31": "Revenues",
+   "2024-01-31": "Revenues",
+   "2025-01-31": "Revenues",
+   "2026-01-31": "Revenues"
+  },
+  "tag_matches": {
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 4,
+   "Revenues": 4
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 0,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 2,
+   "Revenues": 1,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2023-01-31": 611289000000.0,
+   "2024-01-31": 648125000000.0,
+   "2025-01-31": 680985000000.0,
+   "2026-01-31": 713163000000.0
+  }
+ },
+ "XOM": {
+  "compared_years": 4,
+  "per_year_winner": {
+   "2023-12-31": "Revenues",
+   "2025-12-31": "Revenues"
+  },
+  "tag_matches": {
+   "Revenues": 2
+  },
+  "tag_rank": {
+   "HealthCareOrganizationRevenue": 6,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 1,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 2,
+   "Revenues": 0,
+   "SalesRevenueGoodsNet": 4,
+   "SalesRevenueNet": 3,
+   "SalesRevenueServicesNet": 5
+  },
+  "yfinance": {
+   "2022-12-31": 398675000000.0,
+   "2023-12-31": 334697000000.0,
+   "2024-12-31": 339247000000.0,
+   "2025-12-31": 323905000000.0
+  }
+ }
+}
